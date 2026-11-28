@@ -1,16 +1,23 @@
 # STATUS (kept current by the pilot agent)
 
-Last update: 2026-11-28 (session in progress). Branch: `research-plan` (from `main` at ba38f87; `main` already held the 22 Nov analysis as one commit, "progress", made by the researcher on 24 Nov).
+Last update: 2026-11-28. Branch: `research-plan` (from `main` at ba38f87; `main` already held the 22 Nov analysis as one commit, "progress", made by the researcher on 24 Nov).
 Policy: Claude runs the project and drafts the paper; the researcher edits later. Authorship and the AI-use statement are placeholders in paper/main.tex.
 
-## Where this project is (plain-language summary, 2026-11-28)
+## Where this project is (plain-language summary, 2026-11-28, end of session)
 
-**About 80% done.** The analysis is finished and the paper is a complete draft; what remains is checking, polishing and a few decisions only the researcher can make.
+**About 90% done.** The paper (`paper/main.tex`, revision 3) is a complete draft with final abstract, discussion, limitations and data statement. Only two placeholders remain: `[AUTHORS — TBD]` and `[AI-USE STATEMENT — TBD]`.
 
-- **Finished:** data download, outburst detection, timescale measurements, validation against two published samples, the main test (decay time vs orbital period: no significant trend, slope 0.17 with 95% range −0.17 to 0.52, 13 systems), robustness checks, decay-shape fits, light-curve figures, a literature search for competing papers (none found), a check of every reference and every number, an honest record of how the analysis plan was (and was not) frozen, and a full paper draft.
-- **In progress now (28 Nov session):** a referee-style critical read of the paper, a second pass over numbers and citations (does each cited paper really say what we claim?), extra robustness checks that need no new data, and making the draft as close to submission-ready as possible.
-- **Next:** compile the LaTeX (no TeX program on this Mac; Overleaf will do it), add a figure for the decay fits, final read by the researcher and mentor.
-- **Needs the researcher:** (1) authorship and AI-use statement; (2) whether to email Saraswati et al. about the GS 1354−64 event; (3) venue (MNRAS paper or short note); (4) a by-hand ADS citation search; (5) MAXI on-demand 2–12 keV light curves (manual web tool); (6) mentor input on the bolometric correction, which blocks the luminosity analyses (H3, H4).
+- **Finished:** everything listed below, plus (28 Nov) a referee-style read; a check that each cited paper says what we claim; 14 extra robustness checks; a direct look at the form King & Ritter actually predicted (rise up to about a day, then flat); a new figure for the decay fits; corrected Table 1.
+- **Main message now:** no increase of decay time with orbital period is detected (slope 0.17, range −0.17 to 0.52). A steep increase over the whole period range is unlikely. But the predicted "rise then plateau" shape is neither supported nor ruled out: the plateau we find (36 d) matches the predicted 40 d, and the 8 short-period systems are too few to test the rise.
+- **Not done:** the LaTeX has never been compiled (no TeX on this Mac; paste into Overleaf with the MNRAS template). Luminosity analyses (H3, H4) are out of scope of this paper and stated as such.
+- **Choices made without the researcher (please review):**
+  1. Saraswati et al. were not contacted; the paper says "most likely contamination" and states the limits.
+  2. Venue assumed MNRAS (full paper). A shorter note would need cutting.
+  3. No bolometric correction adopted; H3/H4 dropped from this paper and listed under limitations.
+  4. MAXI on-demand 2–12 keV not run; replaced by a 2–20, 2–4, 4–10 keV and BAT check.
+  5. Table inputs left as analysed (XTE J1650−500 period 0.8% low; effect nil); only a text label for Swift J1753.5−0127 was corrected.
+  6. Title changed to a question; conflict-of-interest and author-contribution lines removed (they belong to the authorship decision).
+- **Needs the researcher:** (1) authorship and AI-use statement; (2) compile on Overleaf and read the PDF; (3) by-hand ADS citation check (two clicks, see notes/novelty.md); (4) decide whether to write to Saraswati et al. before submission; (5) mentor read, especially §2 (expected slopes) and §5.5; (6) venue.
 
 ## Main result (unchanged)
 H1: slope B = 0.17, 95% interval [−0.17, 0.52], 13 systems / 26 outbursts. H1 not supported. Power 0.84 for B = 0.5, 0.39 for B = 0.3.

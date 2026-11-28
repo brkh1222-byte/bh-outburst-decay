@@ -1,0 +1,67 @@
+{
+ "M2_fixed_1d": {
+  "B_below_break": [
+   -0.24,
+   0.214,
+   0.674
+  ],
+  "plateau_d": [
+   21.23,
+   35.523,
+   58.428
+  ],
+  "sigma_int": [
+   0.152,
+   0.24,
+   0.414
+  ],
+  "P_B_gt_0": 0.837,
+  "P_B_ge_1_3": 0.289,
+  "P_B_ge_2_3": 0.027,
+  "P_B_ge_5_6": 0.006
+ },
+ "M2_fixed_0.5d": {
+  "B_below_break": [
+   -0.273,
+   0.394,
+   1.056
+  ],
+  "P_B_ge_2_3": 0.19
+ },
+ "M2_fixed_2d": {
+  "B_below_break": [
+   -0.178,
+   0.177,
+   0.534
+  ],
+  "P_B_ge_2_3": 0.006
+ },
+ "M2_free": {
+  "B_below_break": [
+   -0.29,
+   0.413,
+   1.813
+  ],
+  "break_log10P": [
+   -0.691,
+   -0.411,
+   0.623
+  ],
+  "P_B_ge_2_3": 0.325,
+  "note": "break prior flat in [-0.7, 0.7]; posterior of the break is broad"
+ },
+ "power_short": {
+  "N_systems": 8,
+  "sigma_int": 0.23,
+  "n_sim": 200,
+  "B_0.333": 0.17,
+  "B_0.667": 0.43,
+  "B_0.833": 0.6
+ },
+ "power_M2_fixed_1d_B_2_3": {
+  "power": 0.825,
+  "n_sim": 200,
+  "sigma_int": 0.23,
+  "plateau_logtau": 1.55
+ }
+}

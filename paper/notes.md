@@ -133,3 +133,59 @@ Not checked against a file because they are settings stated in the code: detecti
 
 ### Reference check (2026-11-25)
 All 47 entries of paper/references.bib: 46 DOIs resolve (45 on Crossref, lmfit on DataCite) and match authors, year, journal, volume and page. Corrected: titles of Saraswati2025, Tetarenko2018b, Maheshwari2026. Added and verified: Tominaga2020 (ApJ 899, L20), Orosz2004 (ApJ 616, 376), Newville2014 (Zenodo, doi:10.5281/zenodo.11813). ShakuraSunyaev1973 has no DOI; only the ADS bibcode (1973A&A....24..337S) was confirmed to resolve. Every \cite key has an entry and every entry is cited. Not done: opening each paper to confirm that it says what the text attributes to it (only abstracts were read for the papers named in notes/novelty.md).
+
+
+## 2026-11-28 referee pass (AI pilot agent)
+
+### What a referee would have caught, and what was done
+1. **The prediction is not a single power law.** King & Ritter (1998, abstract) predict an increase that levels off near 40 d above about a day. New §5.5 and results/h1_break_checks.json. The paper no longer says steep slopes are "excluded"; it says they are disfavoured for a single power law and not excluded below a break.
+2. **Swift J1753.5−0127 was labelled as a spectroscopic (radial-velocity) period.** It is from Hα line modulation (Yanes-Rizo et al. 2025 abstract). Label corrected in data/sample.csv (text field only; no number changed, H1 unaffected) and Table 1; "ten radial-velocity orbits" → nine; new strict variant.
+3. **Slopes 2/3 and 5/6 are our own scalings**, not quoted by King & Ritter; now stated. Luminosity–period trend (Wu et al. 2010) lowers the expected slope; stated.
+4. Table 1 cited compilations for five periods → now cites the original papers (all verified on Crossref).
+5. Missing checks added: seeds/Monte Carlo precision, Student-t, median, prior, bands, BAT, leave-two-out, bootstrap, OLS, post-hoc power.
+6. Dubus et al. (2019) find wind mass loss insufficient to explain fast decays; nuance added. Yan & Yu's own explanation (shrinking outer disc) added.
+7. GX 339−4 "became shorter over time" was unquantified; now Kendall −0.64, p = 0.009 (unplanned, flagged as a hint).
+
+### Citation-claim checks (does the cited paper say it?)
+| Claim in paper | Source checked | Result |
+|---|---|---|
+| Yan & Yu: 110 outbursts, 36 transients, 1996–2011; 42 BH outbursts; 0.1 Crab cut; 90/50/10% selection rule with the 80/66/33/20/1% limits; factor-2 spike rule; no decay–period correlation below 40 d; rise Spearman 0.51, 0.63, 0.29; shrinking-disc explanation | arXiv:1408.5146 LaTeX source | all confirmed; the error-based spike rule is ours (now stated) |
+| Shahbaz et al.: disc radius 80% of Roche lobe; τ = R_h²/3ν; exponential vs linear by peak luminosity | arXiv:astro-ph/9807174 source | confirmed |
+| King & Ritter: decay 20–40 d; τ increases with period, levels off ≈ 40 d above ≈ 1 d; linear decay at late times | publisher abstract only (full text paywalled; not on arXiv) | confirmed at abstract level; formula taken via Shahbaz et al. |
+| Dubus et al. 1999: T_irr⁴ ∝ Ṁ/R² | arXiv:astro-ph/9809036 source, eq. | confirmed |
+| Mihara et al. 2011: GSC PSF 1.5° FWHM | arXiv:1103.4224 source | confirmed |
+| Krimm et al. 2013: 1 mCrab = 0.00022 ct cm⁻² s⁻¹ (15–50 keV) | arXiv:1309.0755 source | confirmed |
+| Saraswati et al.: 9 dynamical BHs, 15 outbursts + 18 mini-outbursts, 1996–2024; 0.1 Crab outburst/mini-outburst limit; MAXI 2–12 keV on-demand; "indeed increased with the orbital period", no saturation, mean 43.63 d, no statistic; two GS 1354−64 outbursts, no mention of MAXI J1348−630 | publisher full text through a summarising fetch tool (two reads) | confirmed, with the caveat that the tool summarises |
+| Alabarta et al.: failed outbursts ≈ 33% of 128 outbursts | arXiv abstract | confirmed |
+| Soria et al.: 2.2 h period inferred from decay etc. | arXiv abstract | confirmed |
+| Casares et al. 2023: 0.278(8) d from superhump + ellipsoidal light; K2 from FWHM relation | arXiv abstract | confirmed |
+| Yanes-Rizo et al. 2025: 3.26 ± 0.02 h from Hα centroid and trough modulation; companion velocities not detected | arXiv abstract | confirmed → label corrected |
+| Jana et al.: dips every 7.02 ± 0.18 h | arXiv abstract | confirmed |
+| Heida et al.: "confirm the 1.76 day orbital period" | arXiv abstract | confirmed; the 4-digit value is BlackCAT's (footnote c) |
+| Torres et al. 2019: 0.68549 ± 0.00001 d; Mata Sánchez et al. 2025: 10.8038 ± 0.0010 h | arXiv abstracts | confirmed |
+| Tetarenko et al. 2018a: 21 outbursts, α ≈ 0.2–1, winds; 2018b: irradiation | arXiv abstracts | confirmed |
+| Dubus et al. 2019: thermal winds shorten outbursts, insufficient alone | arXiv abstract | confirmed; nuance added |
+| Wu et al. 2010: peak L/L_Edd increases with period | arXiv abstract | confirmed (no exponent quoted in the paper) |
+| Tominaga et al. 2020: discovery 2019 Jan 26; first peak at T = 14 d | Crossref abstract | confirmed |
+| Corral-Santana et al. 2016; Tetarenko et al. 2016; Lasota 2001; Hameury 2020 (general statements) | arXiv abstracts | consistent |
+Not checked beyond metadata: Dubus et al. 2001, Eggleton 1983, Kelly 2007, Vehtari et al. 2017, Akaike 1974, Schwarz 1978, Levine et al. 1996, Matsuoka et al. 2009, Frank, King & Raine 2002, Shakura & Sunyaev 1973, software papers (standard uses).
+
+### New numbers in the paper (2026-11-28) and their source
+| Where | Statement | Value in file | File |
+|---|---|---|---|
+| §5.3 | five seeds: medians 0.167–0.171, upper limits 0.506–0.521; ≈ 4600 effective samples | same; 4638 | results/h1_more_checks.json (seeds) |
+| §5.3 | post-hoc power 0.48 (B = 1/3), 0.99 (B = 2/3) | 0.475, 0.99 | h1_more_checks.json (power_posthoc) |
+| Table 4 | RV orbits only 9/22: 0.16 (−0.28, 0.67) | 0.159 (−0.278, 0.665) | h1_more_checks.json (rv_strict) |
+| Table 4 | Student-t 0.20 (−0.16, 0.53); median 0.15 (−0.23, 0.52); flat σ prior 0.18 (−0.19, 0.54) | 0.204 (−0.157, 0.526); 0.150 (−0.228, 0.523); 0.175 (−0.191, 0.537) | h1_more_checks.json |
+| Table 4, §5.4, §6.6 | bands: 2–20 keV 0.19 (−0.15, 0.54); 2–4 keV 0.17 (−0.15, 0.50); 4–10 keV 0.06 (−0.29, 0.42); BAT −0.03 (−0.60, 0.54); τ change median < 0.01 dex, SD 0.05, 0.10, 0.17 dex | 0.191 (−0.145, 0.539); 0.172 (−0.150, 0.497); 0.056 (−0.290, 0.422); −0.030 (−0.595, 0.540); −0.008/0.054, +0.009/0.095, −0.082/0.172 | h1_more_checks.json (band_*, bat_for_this_work). Note: the 4–10 keV median shift is −0.08 dex; "< 0.01" in the text refers to 2–20 and 2–4 keV only |
+| §5.4 | leave-two-out: 78 fits, medians −0.07 to 0.33; upper limit < 2/3 in 75; lower limit > 0 in 2 (both without GRS 1716−249) | −0.074, 0.334; 75; 2 | h1_more_checks.json (leave_two_out) |
+| §5.4 | bootstrap 0.17 (−0.24, 0.45); OLS 0.18 ± 0.15 | 0.171 (−0.241, 0.448); 0.182 ± 0.149 | h1_more_checks.json |
+| Table 4, §5.5, abstract, §7 | P < 1 d: 8 systems, 0.43 (−0.41, 1.25), P(B ≥ 2/3) = 0.25; P ≥ 1 d: 5 systems/18 outbursts, 0.84 (−1.38, 2.65) | 0.426 (−0.409, 1.251), 0.248; 0.837 (−1.38, 2.645) | h1_more_checks.json (short_period, long_period) |
+| §5.5, abstract, §7 | break at 1 d: slope 0.21 (−0.24, 0.67); P(≥1/3) 0.29; P(≥2/3) 0.03; plateau 36 d (21–58); AIC 5.04 | 0.214 (−0.240, 0.674); 0.289; 0.027; 35.5 (21.2–58.4); 5.04 | results/h1_break_checks.json (M2_fixed_1d); h1_more_checks.json (M2_break_1d) |
+| §5.5 | break at 0.5 d: 0.39 (−0.27, 1.06), P 0.19; at 2 d: 0.18 (−0.18, 0.53), P 0.006; free break: 0.41 (−0.29, 1.81) | 0.394 (−0.273, 1.056), 0.19; 0.177 (−0.178, 0.534), 0.006; 0.413 (−0.29, 1.813) | h1_break_checks.json |
+| §5.5 | power, short-period subsample: 0.43 (B = 2/3), 0.17 (1/3); fixed-break model, full sample, B = 2/3: 0.83 | 0.43, 0.17; 0.825 | h1_break_checks.json |
+| §5.5 | five long-period systems span 0.37 dex | log10(2.622/1.116) = 0.371 | results/h1_sources_primary.csv |
+| §6.1 | P(B ≥ 0.5) = 0.03 | 0.031 | results/h1_extra.json (P_B_gt) |
+| §6.1 | GX 339−4 trend: τ_K = −0.64, p = 0.009 (10); −0.73, p = 0.06 (6 MAXI) | −0.644, 0.0092; −0.733, 0.057 | h1_more_checks.json (gx339_trend) |
+| §3.3 | period errors ≤ 3% (0.012 dex) | GRS 1716−249: 0.008/0.278 | data/sample.csv |
+| §1 | Saraswati mean decay time 44 d | 43.63 d | publisher text (see table above) |
