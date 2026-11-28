@@ -189,3 +189,81 @@ Not checked beyond metadata: Dubus et al. 2001, Eggleton 1983, Kelly 2007, Vehta
 | §6.1 | GX 339−4 trend: τ_K = −0.64, p = 0.009 (10); −0.73, p = 0.06 (6 MAXI) | −0.644, 0.0092; −0.733, 0.057 | h1_more_checks.json (gx339_trend) |
 | §3.3 | period errors ≤ 3% (0.012 dex) | GRS 1716−249: 0.008/0.278 | data/sample.csv |
 | §1 | Saraswati mean decay time 44 d | 43.63 d | publisher text (see table above) |
+
+## Suggested AI-use statement (draft for the author to approve; 2026-11-29)
+
+To replace `[AI-USE STATEMENT --- TBD]` in the Acknowledgements of paper/main.tex. Edit freely; it must be true of what the author actually did.
+
+> *Use of AI tools.* An AI assistant (Claude, Anthropic) was used extensively in this work, under the direction of the author. It wrote the analysis code, ran the analysis, searched the literature, checked the references and the numbers against the result files, reviewed the analysis critically, and drafted the text of this manuscript, which the author then read and edited. The research question, the choice of sample and the decisions on what to report were made by the author. The analysis plan, the record of its deviations and all code are public, so that every step can be checked. The author has reviewed the code, the results and the text and takes full responsibility for the content of this paper. The AI assistant is not an author.
+
+Points to confirm before using it: (1) that the author has in fact read the code and the full text; (2) whether "the research question ... were made by the author" matches how the project was run (the proposal was also drafted with AI help; if so, say "developed by the author with AI assistance"); (3) the journal's current policy on AI disclosure (MNRAS/OUP asks for disclosure in the Acknowledgements or Methods and does not allow AI tools as authors).
+
+## Complete citation check (2026-11-29)
+
+Every entry of paper/references.bib (51) was checked by script: first author and listed author order, number of authors when no "and others", year, volume, first page or article number, and title, against the Crossref record of its DOI (`https://api.crossref.org/works/<DOI>`; DataCite for the Zenodo DOI). ADS pages and API were not reachable without a token; ADS was used only for the scans of King & Ritter (1998) and Shakura & Sunyaev (1973).
+
+**Summary: 51 entries; 51 verified; 0 not verifiable.** Corrections made today: Shakura & Sunyaev title punctuation; Astropy author list shortened to "Astropy Collaboration et al." (it printed without a comma). Corrections made on 25 Nov: titles of Saraswati2025, Tetarenko2018b, Maheshwari2026. arXiv ids are given for three entries only (Shahbaz1998 astro-ph/9807174, YanYu2015 1408.5146, Maheshwari2026 2602.20988); each was confirmed on 25 Nov to be the same paper as the journal reference.
+
+| Entry | Source checked | Result |
+|---|---|---|
+| KingRitter1998 | Crossref 10.1046/j.1365-8711.1998.01295.x | VERIFIED |
+| Shahbaz1998 | Crossref 10.1046/j.1365-8711.1998.01991.x | VERIFIED |
+| Lasota2001 | Crossref 10.1016/S1387-6473(01)00112-9 | VERIFIED |
+| Hameury2020 | Crossref 10.1016/j.asr.2019.10.022 | VERIFIED |
+| Dubus2001 | Crossref 10.1051/0004-6361:20010632 | VERIFIED |
+| Dubus1999 | Crossref 10.1046/j.1365-8711.1999.02212.x | VERIFIED |
+| YanYu2015 | Crossref 10.1088/0004-637X/805/2/87 | VERIFIED |
+| Tetarenko2016 | Crossref 10.3847/0067-0049/222/2/15 | VERIFIED |
+| Tetarenko2018a | Crossref 10.1038/nature25159 | VERIFIED |
+| Tetarenko2018b | Crossref 10.1093/mnras/sty1798 | VERIFIED |
+| Dubus2019 | Crossref 10.1051/0004-6361/201936333 | VERIFIED |
+| Alabarta2021 | Crossref 10.1093/mnras/stab2241 | VERIFIED |
+| Saraswati2025 | Crossref 10.1093/mnras/staf042 | VERIFIED |
+| Maheshwari2026 | Crossref 10.1007/s12036-026-10152-5 | VERIFIED |
+| CorralSantana2016 | Crossref 10.1051/0004-6361/201527130 | VERIFIED |
+| Matsuoka2009 | Crossref 10.1093/pasj/61.5.999 | VERIFIED |
+| Mihara2011 | Crossref 10.1093/pasj/63.sp3.S623 | VERIFIED |
+| Krimm2013 | Crossref 10.1088/0067-0049/209/1/14 | VERIFIED |
+| Levine1996 | Crossref 10.1086/310260 | VERIFIED |
+| ShakuraSunyaev1973 | ADS scan of first page (articles.adsabs.harvard.edu/pdf/1973A&A....24..337S), 19 pages | VERIFIED: A&A 24, 337–355 (1973), title and both authors read from the scan; no DOI exists |
+| Eggleton1983 | Crossref 10.1086/160960 | VERIFIED |
+| FrankKingRaine2002 | Crossref 10.1017/CBO9781139164245 | VERIFIED (book; Crossref title "Accretion Power in Astrophysics", the bib adds "3rd edn") |
+| Kelly2007 | Crossref 10.1086/519947 | VERIFIED |
+| ForemanMackey2013 | Crossref 10.1086/670067 | VERIFIED (Crossref title carries HTML tags around "emcee"; otherwise identical) |
+| Akaike1974 | Crossref 10.1109/TAC.1974.1100705 | VERIFIED |
+| Schwarz1978 | Crossref 10.1214/aos/1176344136 | VERIFIED |
+| Vehtari2017 | Crossref 10.1007/s11222-016-9696-4 | VERIFIED |
+| Astropy2022 | Crossref 10.3847/1538-4357/ac7c74 | VERIFIED (author list in the bib is "Astropy Collaboration and others") |
+| Harris2020 | Crossref 10.1038/s41586-020-2649-2 | VERIFIED |
+| Virtanen2020 | Crossref 10.1038/s41592-019-0686-2 | VERIFIED |
+| Hunter2007 | Crossref 10.1109/MCSE.2007.55 | VERIFIED |
+| McKinney2010 | Crossref 10.25080/Majora-92bf1922-00a | VERIFIED |
+| Torres2019 | Crossref 10.3847/2041-8213/ab39df | VERIFIED |
+| MataSanchez2025 | Crossref 10.1051/0004-6361/202451960 | VERIFIED |
+| Orosz1998 | Crossref 10.1086/305620 | VERIFIED |
+| Orosz2003 | Crossref 10.1017/S0074180900212448 | VERIFIED |
+| Heida2017 | Crossref 10.3847/1538-4357/aa85df | VERIFIED |
+| Casares2023 | Crossref 10.1093/mnras/stad3068 | VERIFIED |
+| Jana2022 | Crossref 10.1093/mnras/stac315 | VERIFIED |
+| Casares2009 | Crossref 10.1088/0067-0049/181/1/238 | VERIFIED |
+| YanesRizo2025 | Crossref 10.1051/0004-6361/202452575 | VERIFIED |
+| Kuulkers2013 | Crossref 10.1051/0004-6361/201219447 | VERIFIED |
+| Soria2022 | Crossref 10.1093/mnras/stac1896 | VERIFIED |
+| CorralSantana2013 | Crossref 10.1126/science.1228222 | VERIFIED |
+| Tominaga2020 | Crossref 10.3847/2041-8213/abaaaa | VERIFIED |
+| Orosz2004 | Crossref 10.1086/424892 | VERIFIED |
+| Newville2014 | DataCite 10.5281/zenodo.11813 | VERIFIED |
+| Orosz2011 | Crossref 10.1088/0004-637X/730/2/75 | VERIFIED |
+| CorralSantana2011 | Crossref 10.1111/j.1745-3933.2011.01022.x | VERIFIED |
+| Greene2001 | Crossref 10.1086/321411 | VERIFIED |
+| Wu2010 | Crossref 10.1088/0004-637X/718/2/620 | VERIFIED |
+
+### King & Ritter (1998), full text (ADS scan, 7 pages, text layer read 2026-11-29)
+- Eq. (5): M_h = M_0 exp(−3νt/R_h²), i.e. τ = R_h²/3ν. Confirms the formula used in §1 and §2.
+- Eq. (34): τ ≈ 40 R_11^{5/4} d, "we have used the fact that ν ∝ R_0^{3/4}". So their own scaling is τ ∝ R^{5/4}, which with R ∝ P^{2/3} gives B = 5/6. The paper text was corrected: it previously said they quote no scaling.
+- Abstract: "The X-ray outburst decay constant τ should on average increase with orbital period, but saturate at a roughly constant value ∼40 d for orbital periods longer than about a day"; "Outbursts of long-period systems should be entirely in the linear decay regime".
+- §2: in longer-period systems the critical accretion rate "may already exceed the Eddington limit", so they "may never be in the exponential regime". Matches the sentence added to §2 of the paper.
+- No arXiv version was found (searches by author and title on 28–29 Nov); the ADS scan is the source.
+
+### Compilation (2026-11-29)
+paper/main.pdf built with tectonic 0.17.0 (`cd paper && tectonic main.tex`): 14 pages, no undefined references or citations, no overfull boxes in the log. Fix needed: mnras.cls already loads hyperref, so `\usepackage[hidelinks]{hyperref}` was replaced by `\hypersetup{hidelinks}`. Remaining harmless warnings: font substitution notes from newtx under XeTeX, and duplicate hyperref anchors for floats. All pages were rendered to images and inspected: five figures and four tables are placed and legible, Table 4 fits the page.

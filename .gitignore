@@ -8,3 +8,6 @@ venv/
 *.edf
 *.fits
 *.h5
+paper/main.log
+paper/main.blg
+paper/main.aux

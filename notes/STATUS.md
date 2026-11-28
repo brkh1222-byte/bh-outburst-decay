@@ -19,6 +19,15 @@ Policy: Claude runs the project and drafts the paper; the researcher edits later
   6. Title changed to a question; conflict-of-interest and author-contribution lines removed (they belong to the authorship decision).
 - **Needs the researcher:** (1) authorship and AI-use statement; (2) compile on Overleaf and read the PDF; (3) by-hand ADS citation check (two clicks, see notes/novelty.md); (4) decide whether to write to Saraswati et al. before submission; (5) mentor read, especially §2 (expected slopes) and §5.5; (6) venue.
 
+## Update 2026-11-29: PDF built, citations fully checked
+
+- `paper/main.pdf` compiles with tectonic (`cd paper && tectonic main.tex`): 14 pages, no undefined references, no overfull boxes; all pages inspected.
+- Author details are three macros at the top of `paper/main.tex` (`\firstauthor`, `\firstaffil`, `\firstemail`), still to be filled in.
+- `[AI-USE STATEMENT --- TBD]` is still in the paper; a suggested statement for the author to approve is in `paper/notes.md`.
+- All 51 references verified (50 on Crossref/DataCite by DOI, Shakura & Sunyaev 1973 from the ADS scan); table in `paper/notes.md`.
+- King & Ritter (1998) read in full (ADS scan): their eq. 34 is τ ≈ 40 R_11^{5/4} d, i.e. the 5/6 slope is theirs; §2 corrected.
+- Still open: author name/affiliation/email; approval of the AI-use statement; mentor/teacher read; whether to write to Saraswati et al.; venue.
+
 ## Main result (unchanged)
 H1: slope B = 0.17, 95% interval [−0.17, 0.52], 13 systems / 26 outbursts. H1 not supported. Power 0.84 for B = 0.5, 0.39 for B = 0.3.
 

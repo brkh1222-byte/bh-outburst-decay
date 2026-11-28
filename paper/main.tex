@@ -12,7 +12,7 @@
 \usepackage{graphicx}
 \usepackage{amsmath}
 \usepackage{booktabs}
-\usepackage[hidelinks]{hyperref}
+\hypersetup{hidelinks}
 
 \newcommand{\taud}{\tau_{\rm d}}
 \newcommand{\taur}{\tau_{\rm r}}
@@ -21,8 +21,13 @@
 
 \title[BH transient decay times vs orbital period]{Do larger discs decay more slowly? Outburst timescales of black hole X-ray transients in the MAXI era and a statistical test against orbital period}
 
-% Authorship is undecided: names, affiliations and contact address are part of this placeholder.
-\author[{[AUTHORS --- TBD]}]{[AUTHORS --- TBD]}
+% Author details: fill in these three macros (one edit).
+\newcommand{\firstauthor}{[FIRST AUTHOR NAME]}
+\newcommand{\firstaffil}{[AFFILIATION]}
+\newcommand{\firstemail}{[EMAIL]}
+\author[\firstauthor]{\firstauthor$^{1}$\thanks{E-mail: \firstemail}
+\\
+$^{1}$\firstaffil}
 
 \date{Accepted XXX. Received YYY; in original form ZZZ}
 \pubyear{2026}
@@ -74,10 +79,10 @@ where $T(R_{\rm h})$ is the midplane temperature at $R_{\rm h}$ and $M$ the blac
 The slope then depends on how $\alpha T(R_{\rm h})$ changes from a small disc to a large one. We consider three cases.
 \begin{itemize}
 \item \textit{Irradiation-dominated disc.} If the outer disc temperature is set by irradiation, $T^4\propto L/R^2$ at a given luminosity $L$ \citep{Dubus1999}, so $T(R_{\rm h})\propto R_{\rm h}^{-1/2}$. Then $\tau\propto R_{\rm h}$ and $B=2/3$.
-\item \textit{Viscously heated disc.} For a gas-pressure-dominated disc with Kramers opacity, $\nu\propto R^{3/4}$ at a given accretion rate \citep{ShakuraSunyaev1973,FrankKingRaine2002}. Then $\tau\propto R_{\rm h}^{5/4}$ and $B=5/6$.
+\item \textit{Viscously heated disc.} For a gas-pressure-dominated disc with Kramers opacity, $\nu\propto R^{3/4}$ at a given accretion rate \citep{ShakuraSunyaev1973,FrankKingRaine2002}. Then $\tau\propto R_{\rm h}^{5/4}$ and $B=5/6$. This is the scaling that \citet{KingRitter1998} adopt: their equation~(34) is $\tau\simeq40\,(R_{\rm h}/10^{11}\,{\rm cm})^{5/4}$\,d.
 \item \textit{Edge pinned at the ionization temperature.} If $\alpha T$ at the disc edge is the same in every system, for example because the edge sits close to the hydrogen ionization temperature, then $\tau\propto R_{\rm h}^{1/2}$ and $B=1/3$. This applies only near the end of the exponential phase, when the luminosity approaches the critical value and the edge is barely ionized.
 \end{itemize}
-The standard expectation for the exponential phase is therefore $B\approx2/3$--$5/6$, with $B\approx1/3$ as a shallow limiting case. These slopes are our own estimates from the scalings above; \citet{KingRitter1998} do not quote a slope. They hold at a fixed luminosity. The peak luminosity in Eddington units tends to increase with orbital period \citep{Wu2010}, and in the irradiation-dominated case a higher luminosity gives a hotter disc edge and a shorter decay, $\tau\propto R_{\rm h}L^{-1/4}$. If $L\propto\porb^{s}$, the slope becomes $2/3-s/4$; for example $B=0.5$ for $s=2/3$. Finally, the slopes apply only where the whole disc is ionized. \citet{KingRitter1998} expect this to fail for periods above about a day, where the decay time should level off (Section~\ref{sec:intro}); a single power law over all periods is therefore a simplification, and we also fit a model with a break (Section~\ref{sec:stats}). Differences in luminosity, accretion rate and $\alpha$ between systems add scatter around these slopes. Differences in black hole mass also add scatter: in the edge-pinned case, equation~(\ref{eq:tau}) gives $\taud\propto M^{2/3}$ at fixed $\porb$, so a factor of two in mass changes $\taud$ by 0.2\dex; the other cases have a similar, weak mass dependence that also involves the luminosity or accretion rate.
+The standard expectation for the exponential phase is therefore $B\approx2/3$--$5/6$, with $B\approx1/3$ as a shallow limiting case. \citet{KingRitter1998} do not quote a slope in orbital period; $5/6$ follows from their scaling with radius, and the other two values are our own estimates. All three hold at a fixed luminosity. The peak luminosity in Eddington units tends to increase with orbital period \citep{Wu2010}, and in the irradiation-dominated case a higher luminosity gives a hotter disc edge and a shorter decay, $\tau\propto R_{\rm h}L^{-1/4}$. If $L\propto\porb^{s}$, the slope becomes $2/3-s/4$; for example $B=0.5$ for $s=2/3$. Finally, the slopes apply only where the whole disc is ionized. \citet{KingRitter1998} expect this to fail for periods above about a day, where the critical accretion rate for a fully ionized disc can exceed the Eddington rate, the decay is linear from the start, and the decay time should level off (Section~\ref{sec:intro}); a single power law over all periods is therefore a simplification, and we also fit a model with a break (Section~\ref{sec:stats}). Differences in luminosity, accretion rate and $\alpha$ between systems add scatter around these slopes. Differences in black hole mass also add scatter: in the edge-pinned case, equation~(\ref{eq:tau}) gives $\taud\propto M^{2/3}$ at fixed $\porb$, so a factor of two in mass changes $\taud$ by 0.2\dex; the other cases have a similar, weak mass dependence that also involves the luminosity or accretion rate.
 
 Three effects can weaken the relation in real data. First, if the peak luminosity is too low to ionize the whole disc, $R_{\rm h}$ is set by the luminosity rather than by the orbit \citep{KingRitter1998,Shahbaz1998}. Second, disc winds remove mass and can shorten the decay independently of disc size \citep{Tetarenko2018a,Dubus2019}. Third, the model describes the accretion rate, while we measure the flux in a fixed X-ray band, which also changes with the spectral state.
 
