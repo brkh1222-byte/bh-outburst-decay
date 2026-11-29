@@ -6,10 +6,10 @@ Model with the lowest BIC, and how many of those wins are clear (next-best model
 | Preferred model | N | of which clear (dBIC of runner-up > 6) |
 |---|---|---|
 | exp | 6 | 2 |
-| linear | 4 | 3 |
+| linear | 3 | 2 |
 | broken | 23 | 17 |
 
-Outbursts fitted: 33.
+Outbursts fitted: 32.
 
 | Source | Peak MJD | era | best | dBIC exp | dBIC linear | dBIC broken | tau exp (d) | tau broken (d) | t_b (d) | jitter (best) | chi2_red lmfit (best) | two-point tau_d | shape ratio |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -36,7 +36,6 @@ Outbursts fitted: 33.
 | 4U 1630-47 | 57086.5 | other | broken | 48.4 | 90.8 | 0.0 | 18.0 [17.4, 18.6] | 16.7 [16.0, 17.5] | 29 [28, 31] | 0.11 | 2.7 | 20.4 | 1.24 |
 | 4U 1630-47 | 57669.5 | study | linear | 79.6 | 0.0 | 8.1 | 38.6 [35.0, 42.9] | 222.7 [72.8, 1293.7] | 22 [7, 42] | 0.39 | 13.7 | 37.1 | 13.02 |
 | 4U 1630-47 | 58334.5 | study | broken | 104.7 | 2.9 | 0.0 | 44.6 [40.9, 48.8] | 185.6 [127.6, 399.4] | 41 [34, 46] | 0.24 | 13.6 | 43.4 | 1.65 |
-| 4U 1630-47 | 58687.5 | study | linear | 17.9 | 0.0 | 9.1 | 13.1 [11.5, 15.1] | 46.2 [18.5, 510.7] | 18 [6, 36] | 2.53 | 10.9 | 19.9 | 3.06 |
 | 4U 1630-47 | 58965.5 | study | broken | 100.7 | 46.6 | 0.0 | 19.8 [18.0, 21.8] | 22.1 [21.6, 22.7] | 46 [46, 47] | 0.09 | 4.6 | 21.2 | 1.85 |
 | 4U 1630-47 | 59498.5 | study | exp | 0.0 | 11.1 | 5.5 | 17.8 [16.8, 18.9] | 17.7 [16.4, 19.2] | 36 [30, 38] | 0.20 | 32.2 | 15.3 | 3.29 |
 | 4U 1630-47 | 60008.5 | study | broken | 28.0 | 29.7 | 0.0 | 247.9 [222.0, 280.0] | 53.6 [43.1, 68.1] | 48 [41, 57] | 0.41 | 204.2 | 85.9 | 0.11 |
@@ -47,6 +46,6 @@ Outbursts fitted: 33.
 | MAXI J1659-152 | 55477.5 | validation | exp | 0.0 | 61.2 | 7.0 | 12.4 [11.8, 12.9] | 12.1 [11.6, 12.7] | 44 [42, 47] | 0.26 | 25.4 | 14.2 | 3.62 |
 | XTE J1752-223 | 55219.5 | validation | broken | 32.6 | 176.2 | 0.0 | 27.5 [27.0, 28.1] | 29.6 [29.0, 30.2] | 78 [72, 83] | 0.10 | 5.6 | 31.2 | 1.47 |
 
-Exponential-fit tau against two-point tau_d,10-90: median log ratio -0.011 dex, robust scatter 0.099 dex, SD 0.231 dex (N = 33).
+Exponential-fit tau against two-point tau_d,10-90: median log ratio -0.006 dex, robust scatter 0.104 dex, SD 0.231 dex (N = 32).
 
 Sampler: 32 walkers, 16000 steps, first third discarded. Largest integrated autocorrelation time over all fits: 1668 steps (median 47).

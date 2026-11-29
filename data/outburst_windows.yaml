@@ -20,6 +20,7 @@ MAXI J1631-479:
 4U 1630-47:
   flag_peaks:
     58490: "confusion: MAXI J1631-479 in outburst at the same time, 0.6 deg away"
+    58687: "confusion (probable): MAXI J1631-479 back in a bright soft state on MJD 58678-58705 (Swift/XRT, Monageng et al. 2021); ratio of the two MAXI files 0.68 as in its 2018-19 outburst (0.66), against 0.44-0.52 in outbursts of 4U 1630-47; added 2026-11-29 after the source checks (amendment 3)"
 
 GS 1354-64:
   flag_peaks:
