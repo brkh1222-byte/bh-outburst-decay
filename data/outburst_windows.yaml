@@ -36,3 +36,9 @@ MAXI J1727-203:
 MAXI J1810-222:
   drop_peaks: [61307]
   reason: "61307: short flare (tau < 1 d), likely artefact or another source; the real 2018-21 outburst is fainter than 0.05 Crab"
+
+# Added 2026-11-29 after the source-confusion audit (src/confusion_audit.py; results/analysis_plan_amendment_3.md).
+H1743-322:
+  flag_peaks:
+    60016: "confusion: SLX 1746-331 (1.2 deg) was the active source in 2023 March; BAT shows <= 0.012 Crab at H1743-322 against 0.13-0.18 Crab in its six outbursts of 2010-2018; added 2026-11-29 after the confusion audit"
+    61279: "confusion (probable): MAXI J1750-327 (0.9 deg) reaches 2.0 Crab in its own MAXI light curve on the same day (r = 0.95); BAT has no data at the peak; added 2026-11-29 after the confusion audit"

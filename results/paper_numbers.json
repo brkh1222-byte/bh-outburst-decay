@@ -8,7 +8,7 @@
   "source": "outburst_table.csv"
  },
  "cat_flagged": {
-  "value": 16,
+  "value": 18,
   "source": "outburst_table.csv"
  },
  "cat_flagged_J1631": {
@@ -16,15 +16,15 @@
   "source": "outburst_table.csv"
  },
  "cat_unflagged": {
-  "value": 39,
+  "value": 37,
   "source": "outburst_table.csv"
  },
  "cat_bright_main": {
-  "value": 24,
+  "value": 22,
   "source": "outburst_table.csv"
  },
  "cat_bright_main_sources": {
-  "value": 13,
+  "value": 12,
   "source": "outburst_table.csv"
  },
  "cat_taud_min": {
@@ -36,7 +36,7 @@
   "source": "outburst_table.csv"
  },
  "cat_taud_median": {
-  "value": 30.5664,
+  "value": 30.6016,
   "source": "outburst_table.csv"
  },
  "cat_bat_ratio_n": {
@@ -64,7 +64,7 @@
   "source": "outburst_table.csv"
  },
  "shape_median": {
-  "value": 1.597,
+  "value": 1.7501,
   "source": "outburst_table.csv"
  },
  "shape_n_gt2": {
@@ -72,11 +72,11 @@
   "source": "outburst_table.csv"
  },
  "shape_n_lt1": {
-  "value": 10,
+  "value": 8,
   "source": "outburst_table.csv"
  },
  "shape_n_valid": {
-  "value": 24,
+  "value": 22,
   "source": "outburst_table.csv"
  },
  "sample_rows": {
