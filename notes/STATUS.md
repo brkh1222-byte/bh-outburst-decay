@@ -5,7 +5,7 @@ Policy: Claude runs the project and drafts the paper; the researcher edits later
 
 ## Where this project is (plain-language summary, 2026-11-29, after the extended test)
 
-**About 90% done** (revised down on 29 Nov evening: the review fixes are in, but a confusion audit, the minor review items and the author's and mentor's reads remain). The paper (`paper/main.pdf`, 20 pages) now contains a second, larger test whose plan was frozen by a public GitHub push before it was run.
+**About 95% done** (29 Nov night: every review item the assistant can do is done; what remains is the author's and the mentor's read and the submission steps). The paper (`paper/main.pdf`, 22 pages) now contains a second, larger test whose plan was frozen by a public GitHub push before it was run.
 
 - **Result of the extended test (18 black-hole systems, periods 0.1–6.5 days):** still no detected increase of decay time with orbital period: slope 0.13 (95% range −0.12 to 0.37). Steep slopes (2/3 or more), which simple theory gives, are now very unlikely (1 in 10 000). The King & Ritter "rise then plateau" shape: plateau 39 d (predicted 40 d), slope below one day 0.22 (−0.14 to 0.57), not detected.
 - **Neutron stars (7 systems, comparison only):** slope 0.35 (0.17 to 0.52), positive, but it depends on one unusual system (GRO J1744−28). Black holes and neutron stars together: 0.22 (0.05 to 0.39). A hint of a shallow relation, not a detection.
@@ -78,12 +78,11 @@ Done after the section above:
 - Plain-language pass on the whole paper, two parts (commits 2c64ef3, 2f9ad80). Paper is 19 pages. Build: `cd paper && tectonic main.tex`.
 - Simulated peer review, 5 reviewer reports, in `notes/review_2026-11-29/` (start with `quick_summary.md`). A brief editorial synthesis is in `editorial_decision.md` (decision: major revision; 43 roadmap items, 11 major).
 
-REVIEW FIXES: done on 29 Nov (evening) for 10 of the 11 major items and 11 minor ones. Item by item: `notes/review_2026-11-29/revision_log.md`. New checks: `src/review_checks.py` → `results/review_checks.json`. Paper is 20 pages and compiles.
-- The 1e-4 probability is confirmed by a grid integration, and is now stated with its conditions (single power law; 0.015 if the 4U 1755-338 event is real; 0.15 if the break is at 0.5 d).
-- King & Ritter (1998) read in full: plateau is 40 d (abstract) or 40-80 d (text), set by the Eddington-limited hot radius of 1-2e11 cm. The reviewer's 160 d is not the model's plateau. New point (our estimate, for the mentor): for a 10 M_sun black hole that radius is reached at 0.2-0.5 d, not 1 d, so the rising part of the prediction is barely tested.
-- The push time of the freeze has a GitHub server record (07:53:18 UTC; result 07:59:15 UTC).
-- BAT cannot confirm or refute the 4U 1755-338 event (no data during it).
-CONFUSION AUDIT done (`src/confusion_audit.py`, `results/confusion_audit.md`): two catalogue events listed under H1743-322 (peaks MJD 60016.5 and 61279.5) probably belong to SLX 1746-331 and MAXI J1750-327. They are not in the period test. The paper marks them and gives counts both ways.
-STILL OPEN: (1) with the author's OK, flag those two windows in `data/outburst_windows.yaml` through a dated amendment and regenerate the catalogue numbers and figures; add `IGRJ17464-3213` as the BAT name of H1743-322 in `data/sample.csv`; (2) title says "MAXI era" (author's choice); (3) the broken sentence in the AI-use paragraph (author's text); (4) abstract is about 430 words, MNRAS allows 250; (5) 22 minor items listed in the revision log.
+REVIEW FIXES: finished on 29 Nov (night). All 43 roadmap items are addressed except item 19 (needs a Zenodo deposit by the author). Item by item: `notes/review_2026-11-29/revision_log.md`; quotes and URLs behind the source checks: `notes/review_2026-11-29/source_checks.md`. Post hoc checks: `src/review_checks.py`, `review_checks2.py`, `review_checks3.py`, `confusion_audit.py`. Paper: 22 pages, compiles with `cd paper && tectonic main.tex`; abstract about 250 words; new title (no "MAXI era").
+- Main result unchanged: extended test B = 0.13 (-0.12 to 0.37); P(B >= 2/3) about 1e-4 for a single power law (confirmed by grid integration), 0.015 if the 4U 1755-338 event is real.
+- King & Ritter (1998) read in full. Plateau 40 d (abstract) or 40-80 d (text). New caveat, our estimate, FOR THE MENTOR: for a 10 M_sun black hole the break lies near 0.2-0.5 d, where the slope is not constrained.
+- Catalogue: THREE windows flagged after the results (amendment 3): H1743-322 at MJD 60016.5 and 61279.5, 4U 1630-47 at 58687.5. Now 21 bright outbursts of 12 sources. No source in a test is affected. `src/apply_flags.py` changed labels only.
+- JEM-X values regenerated and saved; push time of the freeze documented from GitHub's server log.
+LEFT FOR THE AUTHOR: (1) complete the broken sentence in the "Use of AI tools" paragraph; (2) Zenodo DOI; (3) check the Monageng et al. 2021 reference against the journal page; (4) confirm the new title; (5) H1743-322 has no BAT name in data/sample.csv (its file is IGRJ17464-3213).
 
 Waiting on the author: own read-through; teacher's read (sections 2, 5.5, 6); venue (MNRAS has a fee; Open Journal of Astrophysics is free); whether to write to Saraswati et al.

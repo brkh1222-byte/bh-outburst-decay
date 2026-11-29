@@ -19,13 +19,40 @@ Item numbers are those of `editorial_decision.md`. New numbers come from `src/re
 | 10 | Done, with a finding | `src/confusion_audit.py` → `results/confusion_audit.csv`, `.md`: 35 bright unflagged MAXI outbursts checked against all MAXI-list sources within 3.5°. 11 clear, 16 confirmed by BAT, 8 looked at by hand. **Two events listed under H1743−322 are probably not its outbursts:** 2023 March (BAT ≤ 0.012 Crab at H1743−322 against 0.13–0.18 in its six real outbursts; SLX 1746−331, 1.2° away, was the active source) and 2026 (MAXI J1750−327, 0.9° away, reads 2.0 Crab against 1.0; BAT has no data at the peak). Neither is in the period test (H1743−322 has no period). The paper marks them in Table 2 and gives the catalogue counts both ways (24 of 13 sources, or 22 of 12). **Not done, needs the author's OK:** flag them in `data/outburst_windows.yaml` (a fingerprinted file, so it needs a dated amendment) and regenerate the catalogue statistics, shape and fit counts and figures. The same audit explains the 4U 1755−338 event as probable leakage from MAXI J1750−327 (2.1° away). |
 | 11 | Done | Abstract, §2 and §8 say that the slopes are our own reading of the model and that 1/3–1/2 is not excluded. |
 
-## Minor items
+## Minor items (state after the second pass, 2026-11-29 night)
 
-Done in the text: 15 (figure captions name the two 2024 outbursts of GX 339−4), 16 (19 vs 17 sources is correct and is now explained; 0.21 vs 0.22 are two sampling runs of one fit, explained in the caption of Table 6 with the grid value), 24 (softened; reasons given), 25 (walkers, discard, interval type; diagnostics for the extended run), 26, 27, 39, 41, 42, 43, part of 38 (authors not contacted).
+| # | Status | What was done |
+|---|---|---|
+| 12 | Done | Six paragraphs that repeated their plain-language opener were merged; three pure signpost sentences removed. The other openers stay (the author's plain-language choice). |
+| 13 | Pointer | §5.1 now sends the reader to §7.4 where confusion is first used. The section was not moved. |
+| 14 | Done | Fig. 1 legend moved below the panels; Fig. 6a labels moved off the symbols with leader lines. Fig. 2 and 3 were checked and left. |
+| 15, 16 | Done | See first pass. |
+| 17 | Done | Search described with dates and limits (no ADS search); the five compilations checked: only Yan & Yu tested the relation, in words only. |
+| 18 | Done | Abstract rewritten, about 250 words. Title no longer says "MAXI era". |
+| 19 | **Author** | Needs a Zenodo deposit (a DOI for a fixed version). Not something the assistant can do. |
+| 20 | Done | §4.4 says that the planned per-system error formula conflicts with the hierarchical result and names the consistent variant (upper limits 0.53 and 0.43). |
+| 21 | Stated | §4.2 says the Monte Carlo half-width is not a strict standard deviation and gives the two checks that bound the effect. |
+| 22 | Done when the run ends | Power for intrinsic scatter 0.15–0.40 dex (`results/review_checks2.json`). |
+| 23 | Done | §6.3: order depends on the criterion; extended plan named AIC, AICc, BIC and no leave-one-out score. |
+| 24–27 | Done | See first pass. |
+| 28 | Done | All Shahbaz et al. attributions verified in the preprint; one clause added (hot radius about 0.7 of the tidal radius). |
+| 29 | Done | H3 is our own hypothesis; its basis and the L^-1/4 expectation at short periods are now stated. |
+| 30 | Done | Four verified papers added where they fit (Lipunova & Shakura 2000; Lipunova & Malanchev 2017; Powell et al. 2007; Heinke et al. 2015). |
+| 31 | Done, with a finding | The flagged 4U 1630−47 window is the one peaking at MJD 58490.5. The Table 2 row at 58687.5 was a different window and is probably MAXI J1631−479 again; it is now flagged (amendment 3, §6). "Simply repeats" corrected. |
+| 32 | Done | MAXI J1659−152 period note; Cen X-4 period cited to Casares et al. 2007; Cen X-2 note; Eddington wording. The A1524−62 / A 1524−61 naming is left as it is (Chen et al.'s form). |
+| 33 | Done | Derivation of the JEM-X limit stated; the image values were regenerated and saved (`results/confusion/jemx_gs1354_summary.json`). |
+| 34 | Done | Native sampling facts given; the 0.10 dex is called a chosen value. |
+| 35 | Done | MAXI README and Krimm et al. 2013 cited for the Crab factors; the 3.45 sum is called ours. |
+| 36 | Done | MAXI J1659−152 with the RXTE value: 0.12 (−0.13 to 0.39). |
+| 37 | Done | Appendix A lists every manual decision. |
+| 38 | Done | On-demand defaults attributed to the request form; automatic bright-source exclusion mentioned; authors not contacted (stated). |
+| 39, 41–43 | Done | See first pass. |
+| 40 | Done | Injections with linear and exponential-to-linear decays: no bias (≤ 0.003 dex). |
 
-Not done: 12, 13, 18 (style; the plain-language openers were the author's choice), 14 (replot figures), 17, 19 (needs a Zenodo deposit by the author), 20, 21, 22, 23, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 40.
+Left for the author: 19 (Zenodo), the AI-use sentence, a check of the Monageng et al. 2021 reference against the journal page
+(Crossref has only a placeholder), the Chevalier et al. 1989 reference for Cen X-4 (not opened, not cited), and whether to
+write to Saraswati et al.
 
 ## Also noticed
-
-- The abstract has about 430 words; MNRAS allows 250.
 - Reviewer R2 could not open King & Ritter (1998); the copy read here is the ADS scan of the published article.
+- `notes/review_2026-11-29/source_checks.md` holds the quotes and URLs behind items 17 and 28–38.

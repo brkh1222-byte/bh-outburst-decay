@@ -1,0 +1,210 @@
+{
+ "note": "post hoc; see the module docstring of src/review_checks2.py",
+ "item36_MAXI_J1659": {
+  "YanYu_tau_d": 7.24,
+  "ours_tau_d": 14.217954685663306,
+  "our MAXI value (as in the test)": {
+   "single power law": {
+    "B": [
+     -0.11,
+     0.131,
+     0.373
+    ],
+    "P_B_gt_0": 0.867,
+    "P_B_ge_1_3": 0.0481,
+    "P_B_ge_0.5": 0.00248,
+    "P_B_ge_2_3": 0.000103,
+    "P_B_ge_5_6": 5.21e-06
+   },
+   "break fixed at 1 d": {
+    "B": [
+     -0.151,
+     0.207,
+     0.563
+    ],
+    "P_B_gt_0": 0.882,
+    "P_B_ge_1_3": 0.232,
+    "P_B_ge_0.5": 0.0505,
+    "P_B_ge_2_3": 0.00736,
+    "P_B_ge_5_6": 0.000924
+   }
+  },
+  "Yan & Yu ASM value": {
+   "single power law": {
+    "B": [
+     -0.128,
+     0.118,
+     0.391
+    ],
+    "P_B_gt_0": 0.83,
+    "P_B_ge_1_3": 0.0569,
+    "P_B_ge_0.5": 0.00456,
+    "P_B_ge_2_3": 0.000278,
+    "P_B_ge_5_6": 1.78e-05
+   },
+   "break fixed at 1 d": {
+    "B": [
+     -0.186,
+     0.196,
+     0.621
+    ],
+    "P_B_gt_0": 0.845,
+    "P_B_ge_1_3": 0.248,
+    "P_B_ge_0.5": 0.0739,
+    "P_B_ge_2_3": 0.0161,
+    "P_B_ge_5_6": 0.0029
+   }
+  },
+  "mean of the two logs": {
+   "single power law": {
+    "B": [
+     -0.107,
+     0.143,
+     0.402
+    ],
+    "P_B_gt_0": 0.876,
+    "P_B_ge_1_3": 0.07,
+    "P_B_ge_0.5": 0.00491,
+    "P_B_ge_2_3": 0.000249,
+    "P_B_ge_5_6": 1.38e-05
+   },
+   "break fixed at 1 d": {
+    "B": [
+     -0.142,
+     0.234,
+     0.624
+    ],
+    "P_B_gt_0": 0.896,
+    "P_B_ge_1_3": 0.298,
+    "P_B_ge_0.5": 0.084,
+    "P_B_ge_2_3": 0.0159,
+    "P_B_ge_5_6": 0.00242
+   }
+  },
+  "without MAXI J1659-152": {
+   "single power law": {
+    "B": [
+     -0.218,
+     0.025,
+     0.291
+    ],
+    "P_B_gt_0": 0.584,
+    "P_B_ge_1_3": 0.0129,
+    "P_B_ge_0.5": 0.000787,
+    "P_B_ge_2_3": 4.64e-05,
+    "P_B_ge_5_6": 3.35e-06
+   },
+   "break fixed at 1 d": {
+    "B": [
+     -0.391,
+     0.003,
+     0.435
+    ],
+    "P_B_gt_0": 0.507,
+    "P_B_ge_1_3": 0.0615,
+    "P_B_ge_0.5": 0.0135,
+    "P_B_ge_2_3": 0.00252,
+    "P_B_ge_5_6": 0.000449
+   }
+  }
+ },
+ "item40_injection_shapes": {
+  "broken, peak 0.1 Crab": {
+   "N": 240,
+   "recovered_fraction": 0.988,
+   "median_dex": 0.003,
+   "robust_scatter_dex": 0.048,
+   "median_shape_ratio_meas": 1.58,
+   "median_shape_ratio_ref": 1.65
+  },
+  "broken, peak 0.3 Crab": {
+   "N": 240,
+   "recovered_fraction": 0.996,
+   "median_dex": -0.002,
+   "robust_scatter_dex": 0.026,
+   "median_shape_ratio_meas": 1.68,
+   "median_shape_ratio_ref": 1.65
+  },
+  "broken, peak 1.0 Crab": {
+   "N": 240,
+   "recovered_fraction": 0.963,
+   "median_dex": -0.003,
+   "robust_scatter_dex": 0.015,
+   "median_shape_ratio_meas": 1.68,
+   "median_shape_ratio_ref": 1.65
+  },
+  "broken, peak 3.0 Crab": {
+   "N": 240,
+   "recovered_fraction": 0.963,
+   "median_dex": -0.003,
+   "robust_scatter_dex": 0.014,
+   "median_shape_ratio_meas": 1.69,
+   "median_shape_ratio_ref": 1.65
+  },
+  "linear, peak 0.1 Crab": {
+   "N": 240,
+   "recovered_fraction": 0.979,
+   "median_dex": -0.001,
+   "robust_scatter_dex": 0.05,
+   "median_shape_ratio_meas": 2.5,
+   "median_shape_ratio_ref": 2.74
+  },
+  "linear, peak 0.3 Crab": {
+   "N": 240,
+   "recovered_fraction": 0.992,
+   "median_dex": 0.001,
+   "robust_scatter_dex": 0.031,
+   "median_shape_ratio_meas": 2.69,
+   "median_shape_ratio_ref": 2.74
+  },
+  "linear, peak 1.0 Crab": {
+   "N": 240,
+   "recovered_fraction": 0.983,
+   "median_dex": -0.001,
+   "robust_scatter_dex": 0.024,
+   "median_shape_ratio_meas": 2.75,
+   "median_shape_ratio_ref": 2.74
+  },
+  "linear, peak 3.0 Crab": {
+   "N": 240,
+   "recovered_fraction": 0.971,
+   "median_dex": 0.0,
+   "robust_scatter_dex": 0.021,
+   "median_shape_ratio_meas": 2.73,
+   "median_shape_ratio_ref": 2.74
+  }
+ },
+ "item22_power_vs_scatter": {
+  "n_sim": 300,
+  "sigma_int_0.15": {
+   "B_0.00": 0.043,
+   "B_0.30": 0.84,
+   "B_0.50": 1.0,
+   "B_0.67": 1.0
+  },
+  "sigma_int_0.20": {
+   "B_0.00": 0.033,
+   "B_0.30": 0.647,
+   "B_0.50": 0.977,
+   "B_0.67": 1.0
+  },
+  "sigma_int_0.24": {
+   "B_0.00": 0.033,
+   "B_0.30": 0.543,
+   "B_0.50": 0.913,
+   "B_0.67": 1.0
+  },
+  "sigma_int_0.30": {
+   "B_0.00": 0.037,
+   "B_0.30": 0.41,
+   "B_0.50": 0.8,
+   "B_0.67": 0.973
+  },
+  "sigma_int_0.40": {
+   "B_0.00": 0.037,
+   "B_0.30": 0.26,
+   "B_0.50": 0.603,
+   "B_0.67": 0.85
+  }
+ }
+}
