@@ -67,3 +67,61 @@ the authors (needs the researcher).
 
 The same reasoning supports our own flags on the GS 1354−64 MAXI windows at MJD 58537 and 58560
 (the second peak of the leak pattern in point 5).
+
+## Update 2026-11-29: decisive check with INTEGRAL/JEM-X, archive search, and the flux discrepancy
+
+### 1. INTEGRAL imaged the position during the claimed outburst and saw nothing
+- INTEGRAL observed MAXI J1348−630 intensively. HEASARC `intscw` lists 103 pointings with GS 1354−64 within 2.4° of
+  the axis between MJD 58505.6 and 58541.2 (about 315 ks each for JEM-X1, JEM-X2 and ISGRI), including ten pointings
+  on MJD 58523–58525.
+- A public JEM-X1 mosaic was made with the INTEGRAL online analysis service (MMODA; request in
+  `results/confusion/jemx_request.py`): 3–20 keV, 15 pointings, MJD 58522.1–58525.1, OSA 11.2. JEM-X is a coded-mask
+  imager with about 3′ resolution, so the two positions (1.82° apart) are cleanly separated, and its band is soft
+  (it overlaps MAXI's 2–12 keV).
+- Result (`results/confusion/jemx_gs1354_summary.json`, `jemx_3_20_catalog.csv`): MAXI J1348−630 is detected at
+  0.2347 ± 0.0005 counts cm⁻² s⁻¹ (significance 458 in the pixel, 992 in the source list). At the position of
+  GS 1354−64 (exposure 14.6 ks) the flux is −0.0020 ± 0.0004 counts cm⁻² s⁻¹; the largest value within ±2 pixels is
+  0.0015 (3.8σ, typical of the coding noise around a very bright source). No source is listed within 1.4° of it
+  (the six "new sources" at 27–28σ are artefacts of the bright source; the nearest is 1.47° away).
+- Conservative limit: flux < 0.0027 counts cm⁻² s⁻¹ (largest nearby pixel plus 3σ) = **1.2% of MAXI J1348−630**.
+  MAXI J1348−630 was at about 3–4 Crab then (3.1 Crab in our 2–10 keV data; ~4 Crab in 2–20 keV, Tominaga et al. 2020),
+  so GS 1354−64 was below about **0.05 Crab in 3–20 keV**, against the 1.92 Crab listed by Saraswati et al.
+  This closes the remaining loophole of a purely soft outburst that BAT could miss.
+- Limits: one mosaic of three days, standard pipeline products, no dedicated analysis of systematics near a 4 Crab
+  source; the factor ~40 margin makes these irrelevant for the conclusion.
+
+### 2. No pointed observation of GS 1354−64 was triggered
+HEASARC master tables queried by cone search (0.2–0.35°) for MJD 58484–58606 (2019 Jan–Apr): Swift (78 observations in
+total, none in that interval; they cluster in 2015 and 2025–26), NICER (none ever), NuSTAR (26, none in the interval),
+XMM-Newton (0 in the interval), Chandra (0), Suzaku (0). A 1.9 Crab outburst of a known black hole would have been followed up.
+
+### 3. How the event entered a light curve of GS 1354−64
+- Saraswati et al. used MAXI **on-demand** 2–12 keV light curves. The on-demand ReadMe (https://maxi.riken.jp/mxondem/readme)
+  says the product is aperture photometry after Nakahira et al. (2012), with a default source circle of 1.6°
+  (recommended 1–1.5° for dim and 2° for bright sources), a background region out to 3°, and: "Please check confusion
+  of other sources in the source region and the background region by viewing the created image."
+- MAXI's point-spread function is about 1.5° FWHM. A 1.6° circle centred on GS 1354−64 reaches to within 0.2° of
+  MAXI J1348−630, so a large fraction of a 3–4 Crab source falls inside it.
+
+### 4. The peak-flux discrepancy
+`results/confusion/flux_ratio_saraswati_vs_this_work.csv`: for the eight MAXI-era events we share with Saraswati et al.
+(excluding GS 1354−64), their peak flux divided by ours has a median of 1.85 (range 1.04–2.13; the 1.04 is the 2010
+outburst of GX 339−4, where their value may come from RXTE/ASM). Our scale agrees with the MAXI team's own numbers
+(for example ~4 Crab for MAXI J1348−630 in 2–20 keV), so their MAXI on-demand fluxes are high by a factor of about
+1.9, probably through the Crab normalisation of the on-demand count rates. For GS 1354−64 the ratio is 4.0 (2015)
+and 3.4–4.6 (2019). The extra factor of about 2 for this one source, present also in 2015 when the neighbour was
+quiescent, is **not explained**. One possibility, not tested: the standard MAXI product for GS 1354−64 was built
+with an exclusion zone around MAXI J1348−630 that removes part of its own aperture at all epochs.
+
+### 5. If a direct reproduction is wanted (optional, 10 minutes by hand)
+At https://maxi.riken.jp/mxondem/ : target name `GS1354`; position `209.5404, -64.7347`; time from `58480` to `58620`;
+time bin `1` day; GSC band 1 `2`–`12` keV (band 2 any); source radius `1.6`, background `3.0`; Submit; wait for the
+result page and download the light curve and the image. The image should show MAXI J1348−630 at the edge of the
+source circle. Repeat with a source region file that is a 0.7° circle, or with "PSF fit" switched on under Advanced,
+to see the event shrink.
+
+### Conclusion (updated)
+The 2019 "outburst" of GS 1354−64 in Saraswati et al. (2025) is contamination from MAXI J1348−630. Three independent
+imaging instruments that separate the two positions show no source at GS 1354−64 at that time: Swift/BAT (15–50 keV,
+< 0.01 Crab) and INTEGRAL/JEM-X (3–20 keV, < 0.05 Crab), and nobody pointed a telescope at it. The paper now states
+this without "most likely", and keeps the unexplained factor in the flux scale as an open point.

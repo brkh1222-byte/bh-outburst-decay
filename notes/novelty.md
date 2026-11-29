@@ -74,3 +74,27 @@ King + Ritter + outburst; irradiated disc + outburst + decay), 4 OpenAlex full-t
   t_d,10–90 = 43.63 d); no coefficient, p-value, fit or figure for decay time vs period. A direct look at the PDF is still advisable.
 - Not checked: conference proceedings, theses, citers of King & Ritter 1998, Chen, Shrader & Livio
   1997 and Shahbaz, Charles & King 1998.
+
+## Second search, 2026-11-29 (citing papers of six key references)
+
+Method: for each reference, the full list of citing works was downloaded from OpenAlex (`/works?filter=cites:<id>`, titles and abstracts), and every title + abstract was scanned by script for "orbital period" together with "decay", "e-folding" or "decline". Semantic Scholar was used for a second citation count only. ADS needs a token and was not used.
+
+| Reference | OpenAlex citing works (retrieved) | Semantic Scholar count |
+|---|---|---|
+| King & Ritter 1998 | 335 (333) | 247 |
+| Yan & Yu 2015 | 88 (87) | 42 |
+| Saraswati et al. 2025 | 2 (2) | 1 |
+| Tetarenko et al. 2018 (Nature) | 117 (114) | 74 |
+| Shahbaz, Charles & King 1998 | 93 (94) | 73 |
+| Chen, Shrader & Livio 1997 | 592 (592) | 427 |
+
+Fifteen works matched the keyword filter; abstracts of the relevant ones were read. **None performs a statistical test of decay time against orbital period on a sample.** Closest:
+- Heinke et al. 2015 (MNRAS, doi:10.1093/mnras/stu2652, "The nature of very faint X-ray binaries: hints from light curves"): *assumes* the King & Ritter relations to infer orbital periods (~1 h) from the decay times of three outbursts of two very faint transients. Uses the relation; does not test it.
+- "Mining the Aql X-1 long-term X-ray light curve" (2013, MNRAS, doi:10.1093/mnras/stt604): fits exponential/linear decays of 20 outbursts of one source to get disc radius, viscosity and irradiation; remarks that the viscosity is larger than in shorter-period transients. One system.
+- "Bright Mini-outburst Ends the 12 yr Long Activity of the Black Hole Candidate Swift J1753.5–0127" (2019, ApJ, doi:10.3847/1538-4357/ab12dd): notes that mini-outbursts occur in short-period systems. Not a decay-time test.
+- "Accretion and outflow in V404 Cyg" (2019), and single-source papers on Swift J1658.2−4242, IGR J17285−2922, XTE J2012+381, M31 transients: use King & Ritter for one object each.
+- Already known: Yan & Yu 2015 (test done, RXTE era), Saraswati et al. 2025 (qualitative), Wu et al. 2010 (peak luminosity vs period), Tetarenko et al. 2018 (α from decays, no period test).
+
+Limits: 35 of the 333 King & Ritter citers and 57 of the 592 Chen et al. citers have no abstract in OpenAlex and were judged by title only; a test reported only in the body of a paper would be missed; ADS not searched; the references above were read at abstract level only and are identified by title and DOI as listed by OpenAlex; author lists were not verified.
+
+**Verdict (unchanged):** no formal decay-time vs orbital-period test beyond Yan & Yu (2015) was found.
