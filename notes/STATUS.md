@@ -68,3 +68,16 @@ H1: slope B = 0.17, 95% interval [−0.17, 0.52], 13 systems / 26 outbursts. H1 
 ## How to rerun
 `.venv/bin/python -m src.audit_numbers` (light). Heavy, one at a time under `nice`:
 `python -m src.amendment_checks`, `python -m src.plot_lightcurves`, `python -m src.fit_decay --steps 16000` (about 30–60 min on a loaded machine), `python -m src.fit_decay_porb`.
+
+## Handover note (29 Nov 2026, 18:00, written before the chat session was cleared)
+
+Done after the section above:
+- Periods of the added systems verified against the original papers (commit 0b034d1); nothing changed.
+- Author block filled in: Berkh Jadamba, Independent researcher, berkh@hologemma.com.
+- "Use of AI tools" paragraph: the author wrote the current wording personally (commit 0e7afac). It contains a broken sentence ("...analysis scripts, edited."). Do not rewrite this paragraph without asking the author.
+- Plain-language pass on the whole paper, two parts (commits 2c64ef3, 2f9ad80). Paper is 19 pages. Build: `cd paper && tectonic main.tex`.
+- Simulated peer review, 5 reviewer reports, in `notes/review_2026-11-29/` (start with `quick_summary.md`). No editorial synthesis was completed. Indicative verdict: major revision.
+
+NEXT STEP (not started): fix the review findings. Most are wording: state the limits of the 1e-4 probability in the abstract; give both upper limits (0.37 and 0.62 with the 4U 1755-338 event); soften conclusion 5 and the "public freeze" wording; fix text/table mismatches (0.21 vs 0.22; 19 vs 17 sources); remove the stale header comment in main.tex that calls authorship and the AI statement placeholders. One needs a real check: a reviewer computes ~160 d, not 40 d, for the plateau from the scaling in section 2 at a 1 d period; verify against King & Ritter (1998) eq. 34 and the radius used.
+
+Waiting on the author: own read-through; teacher's read (sections 2, 5.5, 6); venue (MNRAS has a fee; Open Journal of Astrophysics is free); whether to write to Saraswati et al.
