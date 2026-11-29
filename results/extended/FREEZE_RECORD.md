@@ -12,3 +12,7 @@
   the neutron-star sample (key `POSTHOC_NS_leave_one_out`).
 - Known weakness of the freeze: the push is the only external timestamp; GitHub commit times are set by the client,
   but the push time is recorded by GitHub (repository activity log / events API).
+- Added 2026-11-29 (after the simulated review): GitHub's repository activity log (`gh api repos/brkh1222-byte/bh-outburst-decay/activity`)
+  records the push of `a3f88ab` at 2026-11-29T07:53:18Z and the push of the result commit `0844dd7` at 07:59:15Z. These times are set
+  by GitHub's servers, not by the client. A copy of the log as returned on 2026-11-29 is `results/extended/github_activity_log.tsv`
+  (columns: time, type, ref, before, after, actor). The copy itself proves nothing; the live log is the evidence, for as long as GitHub keeps it.

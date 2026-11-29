@@ -302,3 +302,20 @@ The bibliography now has 67 entries; all were rechecked by script against Crossr
 incomplete Crossref record (no authors or volume) and was verified from the first page of the ADS scan (MNRAS 277, L45–L50);
 YanesRizo2024 and GonzalezHernandez2014 carry the year of the printed volume (Crossref lists the online year, 2023 and 2013);
 ShakuraSunyaev1973 has no DOI (ADS scan); two title differences are formatting only (book edition, HTML tags).
+
+
+## Revision 4 (2026-11-29): numbers added in answer to the simulated review
+
+| Where | Number in the paper | Value in the file | File | Status |
+|---|---|---|---|---|
+| Abstract, §6.3, §7.1, §8 | P(B ≥ 2/3) about 1e-4; grid 1.0e-4; P(≥1/2) 0.002; P(≥1/3) 0.048; interval −0.11 to 0.37 | 0.000103; 0.00248; 0.0481; −0.11, 0.373 | results/review_checks.json (grid, extended primary, single power law) | OK |
+| §6.3 | 22 of 192 000 draws ≥ 2/3; autocorrelation about 39 steps; about 4900 effective samples | 22; 39.0; 4922 | results/review_checks.json (extended_M1_sampling) | OK |
+| Abstract, §6.3, §7.1, §8 | with the 4U 1755−338 event: P(≥2/3) 0.015; breaks 2, 1, 0.5 d: 0.04, 0.19, 0.61 | 0.0149; 0.0449, 0.189, 0.608 | results/review_checks.json (grid) | OK |
+| §6.3, §7.1, §8 | break at 2 d: 0.15 (−0.12, 0.43), P 0.0005; at 0.5 d: 0.40 (−0.13, 0.92), P 0.15; at 1 d: P 0.007 | 0.15 (−0.125, 0.426), 0.000537; 0.40 (−0.132, 0.922), 0.147; 0.00736 | results/review_checks.json (grid) | OK |
+| Table 6 caption | first test on the grid: 0.17 (−0.16, 0.51); break at 1 d 0.22 (−0.24, 0.67) | 0.17 (−0.164, 0.511); 0.217 (−0.237, 0.673) | results/review_checks.json (grid) | OK |
+| §5.6 | without GX 339−4: 12 systems, 16 outbursts, 3 with more than one; σ_out 0.29 (0.17–0.49); σ_sys < 0.27 | 0.292 (0.172, 0.494); 0.273 | results/review_checks.json (hierarchical_first_test) | OK |
+| §6.1 | BAT: no good data MJD 61262–61297; MJD 61298–61300 consistent with zero, errors 0.02–0.03 Crab; MAXI 0.12–0.19 Crab | 0.024±0.018, −0.019±0.030, −0.007±0.019; MAXI 0.122, 0.178, 0.191 | data/raw/bat/H1755-338.lc.txt, MAXI J1758-338 (not in git; re-download) | OK |
+| §6.1 | H1743−322 3.0° away, peak 1.0 Crab two days earlier, r = 0.65 | as stated | data/outburst_windows_extended.yaml | OK (not recomputed) |
+| §6 | pushes at 07:53:18 and 07:59:15 UTC | same | results/extended/github_activity_log.tsv | OK |
+| §2, §5.5, §7.1, §8 | disc reaches 1–2e11 cm at 0.2–0.5 d (10 M_sun) and 0.6–1.8 d (1.4 M_sun); 160 d from eq. 34 at 1 d | 0.19–0.54 d (companion 1 M_sun); 0.63–1.78 d (companion 0.5 M_sun); 159 d | our estimate: Eggleton (1983) lobe radius, disc at 0.8 of it, Kepler's law | OK; needs the mentor's read |
+| §1, §2, §5.5 | King & Ritter: 40 d above about a day (abstract); 40–80 d for the longest periods, R_11 ≳ 1–2, V404 Cyg about 40 d (text, p. L47); eq. 34 | read in the ADS scan of the article | 1998MNRAS.293L..42K | confirmed in the full text |

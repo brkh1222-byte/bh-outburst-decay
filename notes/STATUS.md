@@ -5,7 +5,7 @@ Policy: Claude runs the project and drafts the paper; the researcher edits later
 
 ## Where this project is (plain-language summary, 2026-11-29, after the extended test)
 
-**About 95% done.** The paper (`paper/main.pdf`, 17 pages) now contains a second, larger test whose plan was frozen by a public GitHub push before it was run.
+**About 90% done** (revised down on 29 Nov evening: the review fixes are in, but a confusion audit, the minor review items and the author's and mentor's reads remain). The paper (`paper/main.pdf`, 20 pages) now contains a second, larger test whose plan was frozen by a public GitHub push before it was run.
 
 - **Result of the extended test (18 black-hole systems, periods 0.1–6.5 days):** still no detected increase of decay time with orbital period: slope 0.13 (95% range −0.12 to 0.37). Steep slopes (2/3 or more), which simple theory gives, are now very unlikely (1 in 10 000). The King & Ritter "rise then plateau" shape: plateau 39 d (predicted 40 d), slope below one day 0.22 (−0.14 to 0.57), not detected.
 - **Neutron stars (7 systems, comparison only):** slope 0.35 (0.17 to 0.52), positive, but it depends on one unusual system (GRO J1744−28). Black holes and neutron stars together: 0.22 (0.05 to 0.39). A hint of a shallow relation, not a detection.
@@ -78,6 +78,11 @@ Done after the section above:
 - Plain-language pass on the whole paper, two parts (commits 2c64ef3, 2f9ad80). Paper is 19 pages. Build: `cd paper && tectonic main.tex`.
 - Simulated peer review, 5 reviewer reports, in `notes/review_2026-11-29/` (start with `quick_summary.md`). A brief editorial synthesis is in `editorial_decision.md` (decision: major revision; 43 roadmap items, 11 major).
 
-NEXT STEP (not started): fix the review findings. Most are wording: state the limits of the 1e-4 probability in the abstract; give both upper limits (0.37 and 0.62 with the 4U 1755-338 event); soften conclusion 5 and the "public freeze" wording; fix text/table mismatches (0.21 vs 0.22; 19 vs 17 sources); remove the stale header comment in main.tex that calls authorship and the AI statement placeholders. One needs a real check: a reviewer computes ~160 d, not 40 d, for the plateau from the scaling in section 2 at a 1 d period; verify against King & Ritter (1998) eq. 34 and the radius used.
+REVIEW FIXES: done on 29 Nov (evening) for 10 of the 11 major items and 11 minor ones. Item by item: `notes/review_2026-11-29/revision_log.md`. New checks: `src/review_checks.py` → `results/review_checks.json`. Paper is 20 pages and compiles.
+- The 1e-4 probability is confirmed by a grid integration, and is now stated with its conditions (single power law; 0.015 if the 4U 1755-338 event is real; 0.15 if the break is at 0.5 d).
+- King & Ritter (1998) read in full: plateau is 40 d (abstract) or 40-80 d (text), set by the Eddington-limited hot radius of 1-2e11 cm. The reviewer's 160 d is not the model's plateau. New point (our estimate, for the mentor): for a 10 M_sun black hole that radius is reached at 0.2-0.5 d, not 1 d, so the rising part of the prediction is barely tested.
+- The push time of the freeze has a GitHub server record (07:53:18 UTC; result 07:59:15 UTC).
+- BAT cannot confirm or refute the 4U 1755-338 event (no data during it).
+STILL OPEN: (1) a systematic neighbour/confusion audit of our own catalogue (new analysis; the most useful next step); (2) title says "MAXI era" (author's choice); (3) the broken sentence in the AI-use paragraph (author's text); (4) abstract is about 430 words, MNRAS allows 250; (5) 22 minor items listed in the revision log.
 
 Waiting on the author: own read-through; teacher's read (sections 2, 5.5, 6); venue (MNRAS has a fee; Open Journal of Astrophysics is free); whether to write to Saraswati et al.
