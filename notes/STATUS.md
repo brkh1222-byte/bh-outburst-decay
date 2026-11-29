@@ -83,6 +83,7 @@ REVIEW FIXES: finished on 29 Nov (night). All 43 roadmap items are addressed exc
 - King & Ritter (1998) read in full. Plateau 40 d (abstract) or 40-80 d (text). New caveat, our estimate, FOR THE MENTOR: for a 10 M_sun black hole the break lies near 0.2-0.5 d, where the slope is not constrained.
 - Catalogue: THREE windows flagged after the results (amendment 3): H1743-322 at MJD 60016.5 and 61279.5, 4U 1630-47 at 58687.5. Now 21 bright outbursts of 12 sources. No source in a test is affected. `src/apply_flags.py` changed labels only.
 - JEM-X values regenerated and saved; push time of the freeze documented from GitHub's server log.
+SHORT VERSION (30 Nov, at the author's request): `paper/letter.tex` / `paper/letter.pdf`, 4 pages, MNRAS letter format, abstract about 200 words, one figure, two tables. It carries the extended test and its caveats only; every number is copied from `paper/main.tex`. The long paper (`main.pdf`, 21 pages, Appendix A removed at the author's request) remains the full account. The author has not yet chosen between them.
 LEFT FOR THE AUTHOR: (1) complete the broken sentence in the "Use of AI tools" paragraph; (2) Zenodo DOI; (3) check the Monageng et al. 2021 reference against the journal page; (4) confirm the new title; (5) H1743-322 has no BAT name in data/sample.csv (its file is IGRJ17464-3213).
 
 Waiting on the author: own read-through; teacher's read (sections 2, 5.5, 6); venue (MNRAS has a fee; Open Journal of Astrophysics is free); whether to write to Saraswati et al.
