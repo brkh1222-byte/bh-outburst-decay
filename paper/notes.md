@@ -294,3 +294,11 @@ Freeze: commit `a3f88ab` (2026-11-29T07:53:14Z, pushed before the run); record i
 New references (all verified on Crossref by DOI, 2026-11-29): Chen1997, Casares2019, YanesRizo2024, Bult2022, Hartman2009, Baglio2014, Lund2003, Winkler2003, Neronov2021. Bibliography now has 60 entries.
 
 Not verified: the periods of A0620−00, GS 2000+25 and GS 1124−68 are BlackCAT values (original papers not opened); neutron-star periods of 4U 1608−52, Aql X-1, GRO J1744−28 and 1A 1744−361 are the values tabulated by Yan & Yu (2015).
+
+## 2026-11-29 period check for the added systems; bibliography re-verified
+See `notes/porb_check_extended.md`: all seven periods agree with the original papers to better than 1%; nothing rerun.
+Seven references added (GonzalezHernandez2014, Wu2016, Casares1995, MataSanchez2017, Wachter2002, Finger1996, Bhattacharyya2006).
+The bibliography now has 67 entries; all were rechecked by script against Crossref/DataCite. Remarks: Casares1995 has an
+incomplete Crossref record (no authors or volume) and was verified from the first page of the ADS scan (MNRAS 277, L45–L50);
+YanesRizo2024 and GonzalezHernandez2014 carry the year of the printed volume (Crossref lists the online year, 2023 and 2013);
+ShakuraSunyaev1973 has no DOI (ADS scan); two title differences are formatting only (book edition, HTML tags).
