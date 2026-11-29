@@ -267,3 +267,30 @@ Every entry of paper/references.bib (51) was checked by script: first author and
 
 ### Compilation (2026-11-29)
 paper/main.pdf built with tectonic 0.17.0 (`cd paper && tectonic main.tex`): 14 pages, no undefined references or citations, no overfull boxes in the log. Fix needed: mnras.cls already loads hyperref, so `\usepackage[hidelinks]{hyperref}` was replaced by `\hypersetup{hidelinks}`. Remaining harmless warnings: font substitution notes from newtx under XeTeX, and duplicate hyperref anchors for floats. All pages were rendered to images and inspected: five figures and four tables are placed and legible, Table 4 fits the page.
+
+## 2026-11-29 extended test: numbers in the paper and their source
+
+Freeze: commit `a3f88ab` (2026-11-29T07:53:14Z, pushed before the run); record in `results/extended/FREEZE_RECORD.md`.
+
+| Where | Statement | Value in file | File |
+|---|---|---|---|
+| Abstract, §6.2, §8 | extended sample: 18 systems, 32 outbursts, 0.100–6.47 d | 18, 32, 0.1004, 6.4712 | results/extended/extended_results.json (N) |
+| §6.2 | power: 0.54 (B = 0.3), 0.91 (0.5), 1.00 (2/3); false positives 0.03; break model 0.87 for 2/3; neutron stars 0.70 for 0.5 | 0.543, 0.913, 1.0, 0.033, 0.87, 0.70 | results/extended/power.json |
+| Abstract, §6.3, §7.1, §8 | H1e: B = 0.13 (−0.12, 0.37); A = 1.54 (35 d); σ_int 0.20 (0.13–0.31); P(B>0) 0.86; P(≥1/3) 0.05; P(≥2/3) 10⁻⁴ | 0.130 (−0.115, 0.372); 1.544; 0.199 (0.134–0.314); 0.860; 0.047; 0.0001 | extended_results.json (H1e_single_power_law) |
+| §7.1 | P(B ≥ 0.5) below 0.01 in the extended test | 0.003 | results/extended/chain_M1.npy (thinned chain) |
+| Abstract, §6.3, §7.1, §8 | H1e-b: slope below 1 d 0.22 (−0.14, 0.57); plateau 39 d (26–56); P(≥2/3) 0.008 | 0.216 (−0.143, 0.568); 38.6 (26.3–56.1); 0.008 | extended_results.json (H1eb_break_1d) |
+| §6.3 | Kendall 0.24, p = 0.18; AIC 0.33 / 0.93 / −0.25 / 0.72; AICc 1.13 / 2.65 / 2.82 / 2.44 | 0.242, 0.182; same | extended_results.json |
+| Table 6 | ten planned rows and the neutron-star rows | all equal to 2 decimals | extended_results.json (robustness, NS, BH_plus_NS_common_slope); results/extended/extended_run.log |
+| §6.3 | leave-one-out medians 0.03–0.19, no lower limit above zero | 0.026–0.190; 0 of 18 | extended_run.log; extended_results.json (leave_one_out) |
+| Table 5 | added outbursts: periods, peak fluxes, τ_d used and Chen et al. values; differences −0.02 to +0.16 dex | A0620−00 31.5/26.3; GS 2000+25 29.0/30.1; GS 1124−68 40.8/28.3; 4U 1543−47 53.2/42.7; A1524−62 57.4; V404 Cyg 38.8 | data/extended_outbursts.csv; results/extended/timescales_archival.csv; data/extended_periods.csv |
+| Abstract, §6.4, §8 | neutron stars: 7 systems, 71 outbursts, 0.07–11.8 d; B = 0.35 (0.17, 0.52); Kendall 0.33, p = 0.37; P(≥2/3) 0.001 | 7, 71, 0.0675–11.83; 0.348 (0.172, 0.517); 0.333, 0.374; 0.0014 | extended_results.json (NS); power.json |
+| §6.4, Table 6 | post hoc: without GRO J1744−28 0.30 (−0.22, 0.59); others keep lower limit above zero | 0.296 (−0.224, 0.594); lower limits 0.054–0.249 | extended_results.json (POSTHOC_NS_leave_one_out) |
+| §6.4, §8 | joint fit: B = 0.22 (0.05, 0.39); neutron-star offset −0.49 dex (0.28–0.69); (2/3)·log 6 = 0.52 | 0.221 (0.047, 0.392); −0.488 (−0.686, −0.279) | extended_results.json (BH_plus_NS_common_slope) |
+| §6.5 | H3: 16 outbursts, 11 systems, log λ_X −2.4 to 0.1; c = 0.13 (−0.11, 0.40); P<1 d 7 outbursts −0.06 (−0.37, 0.32); P≥1 d 9 outbursts/4 systems 0.27 (−0.16, 0.72); with GX 339−4 0.26 (−0.08, 0.59) | same | extended_results.json (H3, H3_with_GX339); results/extended/h3_outbursts.csv |
+| §6.1 | 4U 1755−338 event: ramp to 0.37 Crab, then 0.06 Crab; two-point time 1.9 d; period 0.18 d | 0.366, 0.057; 1.89; 4.4 h | data/outburst_windows_extended.yaml; results/extended/timescales_maxi.csv; data/extended_periods.csv |
+| §7.5 | with the 4U 1755−338 event the upper limit would be 0.62 | 0.624 | extended_results.json (robustness) |
+| §7.4 | JEM-X: 103 pointings MJD 58505–58541; mosaic MJD 58522.1–58525.1; 0.2347 ± 0.0005 vs −0.0020 ± 0.0004; exposure 14.6 ks; limit 1.2%; flux-ratio median 1.85 for eight events | same | results/confusion/jemx_gs1354_summary.json; flux_ratio_saraswati_vs_this_work.csv; notes/confusion_check.md |
+
+New references (all verified on Crossref by DOI, 2026-11-29): Chen1997, Casares2019, YanesRizo2024, Bult2022, Hartman2009, Baglio2014, Lund2003, Winkler2003, Neronov2021. Bibliography now has 60 entries.
+
+Not verified: the periods of A0620−00, GS 2000+25 and GS 1124−68 are BlackCAT values (original papers not opened); neutron-star periods of 4U 1608−52, Aql X-1, GRO J1744−28 and 1A 1744−361 are the values tabulated by Yan & Yu (2015).

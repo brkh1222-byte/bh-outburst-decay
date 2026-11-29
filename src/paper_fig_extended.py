@@ -38,12 +38,13 @@ def main():
         ax.errorbar(g.porb_d, 10 ** g.logtau, yerr=[10 ** g.logtau - 10 ** (g.logtau - g.sig), 10 ** (g.logtau + g.sig) - 10 ** g.logtau],
                     fmt="o", ms=5, color="k", mfc=mfc, capsize=2, lw=0.8, label=lab, zorder=5)
         if new:
+            off = {"A1524-62": (-44, 5), "A0620-00": (-40, -3), "GS 2000+25": (5, -9), "GS 1124-68": (5, 3), "V404 Cyg": (-36, 7)}
             for _, r in g.iterrows():
-                ax.annotate(r.source, (r.porb_d, 10 ** r.logtau), fontsize=6, xytext=(4, 4), textcoords="offset points")
+                ax.annotate(r.source, (r.porb_d, 10 ** r.logtau), fontsize=6, xytext=off.get(r.source, (4, 4)), textcoords="offset points")
     ax.set_xscale("log"); ax.set_yscale("log")
     ax.set_xlabel(r"$P_{\rm orb}$ (d)"); ax.set_ylabel(r"$\tau_{\rm d,10-90}$ (d)")
     ax.set_title("(a) black holes, extended sample", fontsize=9)
-    ax.legend(fontsize=6.5, loc="upper left", frameon=False)
+    ax.legend(fontsize=6.5, loc="lower right", frameon=False)
     ax = axes[1]
     pn = pd.read_csv(EXT / "extended_sources_ns.csv")
     chn = tp.mcmc(pn.x.values, pn.logtau.values, pn.sig.values, "M1", nstep=8000)
@@ -54,8 +55,9 @@ def main():
     ax.plot(10 ** xx, 10 ** mid, color="#009E73", lw=1.3)
     ax.errorbar(pn.porb_d, 10 ** pn.logtau, yerr=[10 ** pn.logtau - 10 ** (pn.logtau - pn.sig), 10 ** (pn.logtau + pn.sig) - 10 ** pn.logtau],
                 fmt="s", ms=5, color="k", mfc="white", capsize=2, lw=0.8)
+    off = {"4U 1608-52": (-30, 9), "Aql X-1": (6, -10), "Cen X-4": (4, 18), "MAXI J1816-195": (-20, -12), "GRO J1744-28": (-62, 6)}
     for _, r in pn.iterrows():
-        ax.annotate(f"{r.source} ({int(r.n_outbursts)})", (r.porb_d, 10 ** r.logtau), fontsize=6, xytext=(4, 4), textcoords="offset points")
+        ax.annotate(f"{r.source} ({int(r.n_outbursts)})", (r.porb_d, 10 ** r.logtau), fontsize=6, xytext=off.get(r.source, (5, 4)), textcoords="offset points")
     ax.set_xscale("log"); ax.set_xlabel(r"$P_{\rm orb}$ (d)")
     ax.set_title("(b) neutron stars (comparison)", fontsize=9)
     fig.tight_layout()

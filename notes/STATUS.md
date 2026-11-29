@@ -3,21 +3,16 @@
 Last update: 2026-11-28. Branch: `research-plan` (from `main` at ba38f87; `main` already held the 22 Nov analysis as one commit, "progress", made by the researcher on 24 Nov).
 Policy: Claude runs the project and drafts the paper; the researcher edits later. Authorship and the AI-use statement are placeholders in paper/main.tex.
 
-## Where this project is (plain-language summary, 2026-11-28, end of session)
+## Where this project is (plain-language summary, 2026-11-29, after the extended test)
 
-**About 90% done.** The paper (`paper/main.tex`, revision 3) is a complete draft with final abstract, discussion, limitations and data statement. Only two placeholders remain: `[AUTHORS — TBD]` and `[AI-USE STATEMENT — TBD]`.
+**About 95% done.** The paper (`paper/main.pdf`, 17 pages) now contains a second, larger test whose plan was frozen by a public GitHub push before it was run.
 
-- **Finished:** everything listed below, plus (28 Nov) a referee-style read; a check that each cited paper says what we claim; 14 extra robustness checks; a direct look at the form King & Ritter actually predicted (rise up to about a day, then flat); a new figure for the decay fits; corrected Table 1.
-- **Main message now:** no increase of decay time with orbital period is detected (slope 0.17, range −0.17 to 0.52). A steep increase over the whole period range is unlikely. But the predicted "rise then plateau" shape is neither supported nor ruled out: the plateau we find (36 d) matches the predicted 40 d, and the 8 short-period systems are too few to test the rise.
-- **Not done:** the LaTeX has never been compiled (no TeX on this Mac; paste into Overleaf with the MNRAS template). Luminosity analyses (H3, H4) are out of scope of this paper and stated as such.
-- **Choices made without the researcher (please review):**
-  1. Saraswati et al. were not contacted; the paper says "most likely contamination" and states the limits.
-  2. Venue assumed MNRAS (full paper). A shorter note would need cutting.
-  3. No bolometric correction adopted; H3/H4 dropped from this paper and listed under limitations.
-  4. MAXI on-demand 2–12 keV not run; replaced by a 2–20, 2–4, 4–10 keV and BAT check.
-  5. Table inputs left as analysed (XTE J1650−500 period 0.8% low; effect nil); only a text label for Swift J1753.5−0127 was corrected.
-  6. Title changed to a question; conflict-of-interest and author-contribution lines removed (they belong to the authorship decision).
-- **Needs the researcher:** (1) authorship and AI-use statement; (2) compile on Overleaf and read the PDF; (3) by-hand ADS citation check (two clicks, see notes/novelty.md); (4) decide whether to write to Saraswati et al. before submission; (5) mentor read, especially §2 (expected slopes) and §5.5; (6) venue.
+- **Result of the extended test (18 black-hole systems, periods 0.1–6.5 days):** still no detected increase of decay time with orbital period: slope 0.13 (95% range −0.12 to 0.37). Steep slopes (2/3 or more), which simple theory gives, are now very unlikely (1 in 10 000). The King & Ritter "rise then plateau" shape: plateau 39 d (predicted 40 d), slope below one day 0.22 (−0.14 to 0.57), not detected.
+- **Neutron stars (7 systems, comparison only):** slope 0.35 (0.17 to 0.52), positive, but it depends on one unusual system (GRO J1744−28). Black holes and neutron stars together: 0.22 (0.05 to 0.39). A hint of a shallow relation, not a detection.
+- **Luminosity (H3):** inconclusive. H4 not tested.
+- **GS 1354−64:** now decisive (INTEGRAL image shows nothing there).
+- **Honest limits:** the new test reuses the 13 old systems; only 5 are new, and they alone say little. One odd MAXI event (4U 1755−338) was set aside by hand before the test; with it the upper limit would be 0.62 instead of 0.37.
+- **Needs the researcher:** read the PDF (esp. new Section 6); approve the AI-use statement; decide whether to write to Saraswati et al.; mentor read of §2, §5.5, §6; venue; by-hand ADS check.
 
 ## Update 2026-11-29 (later): weakness-patching phase
 
