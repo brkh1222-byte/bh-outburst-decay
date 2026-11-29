@@ -19,6 +19,14 @@ Policy: Claude runs the project and drafts the paper; the researcher edits later
   6. Title changed to a question; conflict-of-interest and author-contribution lines removed (they belong to the authorship decision).
 - **Needs the researcher:** (1) authorship and AI-use statement; (2) compile on Overleaf and read the PDF; (3) by-hand ADS citation check (two clicks, see notes/novelty.md); (4) decide whether to write to Saraswati et al. before submission; (5) mentor read, especially §2 (expected slopes) and §5.5; (6) venue.
 
+## Update 2026-11-29 (later): weakness-patching phase
+
+1. **Sample size.** Extended sample built: 18 black-hole systems / 32 outbursts (13 old + A0620−00, GS 2000+25, GS 1124−68, V404 Cyg, A1524−62), periods 0.10–6.5 d; four old outbursts remeasured from Ariel V / Ginga / Vela 5B archival light curves with our own code (`src/archival.py`). Neutron-star comparison sample: 8 systems. Tables: `data/extended_outbursts.csv`, `data/extended_periods.csv`.
+2. **Frozen plan.** `results/analysis_plan_extended_v1.md` + one-page summary `notes/extended_plan_summary.md`. The user said to proceed without waiting; order kept: power simulation → plan → push (public timestamp) → test.
+3. **H3/H4.** `data/luminosity_params.csv`; H3 planned as exploratory without bolometric correction; H4 not testable.
+4. **GS 1354−64.** Decisive: INTEGRAL/JEM-X image shows nothing at its position (< 0.05 Crab) during the claimed 1.9 Crab outburst; no pointed observations were triggered; paper says "is contamination". Details: notes/confusion_check.md.
+5. **Novelty.** Second search (citers of six key papers, 1200+ works): no formal decay-time vs period test found. notes/novelty.md.
+
 ## Update 2026-11-29: PDF built, citations fully checked
 
 - `paper/main.pdf` compiles with tectonic (`cd paper && tectonic main.tex`): 14 pages, no undefined references, no overfull boxes; all pages inspected.

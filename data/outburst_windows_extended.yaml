@@ -1,0 +1,7 @@
+# Manual decisions for the EXTENDED source list (data/sample_extended.csv), made on 2026-11-29
+# BEFORE the extended test, from the light curves only (no orbital period was consulted).
+# Read by src/extended_sample.py (flag_peaks only); the measurement in src/extended_measure.py is automatic.
+
+4U 1755-338:
+  flag_peaks:
+    61281: "artefact suspected: 12-day ramp to 0.37 Crab ending in a one-day data gap (MJD 61283) after which the flux is 0.06 Crab; the same ramp-and-gap pattern repeats at MJD 61300 and starts again at 61318. H1743-322, 3.0 deg away, peaked at 1.0 Crab on MJD 61279.5 (Pearson r = 0.65 between the two light curves). Not the shape of an outburst decay; the two-point time (1.9 d) measures the drop across the gap."

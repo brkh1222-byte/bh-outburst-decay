@@ -1,0 +1,149 @@
+V404 Cyg            MAXI 1day   ok
+V404 Cyg            MAXI 1orb   ok
+V404 Cyg            BAT         no BAT name in sample.csv
+MAXI J1305-704      MAXI 1day   ok
+MAXI J1305-704      MAXI 1orb   ok
+MAXI J1305-704      BAT         no BAT name in sample.csv
+Swift J1910.2-0546  MAXI 1day   ok
+Swift J1910.2-0546  MAXI 1orb   ok
+Swift J1910.2-0546  BAT         no BAT name in sample.csv
+4U 1755-338         MAXI 1day   ok
+4U 1755-338         MAXI 1orb   ok
+4U 1755-338         BAT         no BAT name in sample.csv
+XTE J1118+480       MAXI 1day   ok
+XTE J1118+480       MAXI 1orb   ok
+XTE J1118+480       BAT         no BAT name in sample.csv
+Aql X-1             MAXI 1day   ok
+Aql X-1             MAXI 1orb   ok
+Aql X-1             BAT         no BAT name in sample.csv
+4U 1608-52          MAXI 1day   ok
+4U 1608-52          MAXI 1orb   ok
+4U 1608-52          BAT         no BAT name in sample.csv
+Terzan 5            MAXI 1day   ok
+Terzan 5            MAXI 1orb   ok
+Terzan 5            BAT         no BAT name in sample.csv
+MAXI J1816-195      MAXI 1day   ok
+MAXI J1816-195      MAXI 1orb   ok
+MAXI J1816-195      BAT         no BAT name in sample.csv
+SAX J1808.4-3658    MAXI 1day   ok
+SAX J1808.4-3658    MAXI 1orb   ok
+SAX J1808.4-3658    BAT         no BAT name in sample.csv
+MAXI J0556-332      MAXI 1day   ok
+MAXI J0556-332      MAXI 1orb   ok
+MAXI J0556-332      BAT         no BAT name in sample.csv
+EXO 0748-676        MAXI 1day   ok
+EXO 0748-676        MAXI 1orb   ok
+EXO 0748-676        BAT         no BAT name in sample.csv
+Swift J1858.6-0814  MAXI 1day   ok
+Swift J1858.6-0814  MAXI 1orb   ok
+Swift J1858.6-0814  BAT         no BAT name in sample.csv
+Cen X-4             MAXI 1day   ok
+Cen X-4             MAXI 1orb   ok
+Cen X-4             BAT         no BAT name in sample.csv
+1A 1744-361         MAXI 1day   ok
+1A 1744-361         MAXI 1orb   ok
+1A 1744-361         BAT         no BAT name in sample.csv
+NGC 6440            MAXI 1day   ok
+NGC 6440            MAXI 1orb   ok
+NGC 6440            BAT         no BAT name in sample.csv
+HETE J1900.1-2455   MAXI 1day   ok
+HETE J1900.1-2455   MAXI 1orb   ok
+HETE J1900.1-2455   BAT         no BAT name in sample.csv
+MXB 1659-298        MAXI 1day   ok
+MXB 1659-298        MAXI 1orb   ok
+MXB 1659-298        BAT         no BAT name in sample.csv
+XTE J1710-281       MAXI 1day   ok
+XTE J1710-281       MAXI 1orb   ok
+XTE J1710-281       BAT         no BAT name in sample.csv
+
+57 requests, 0 failed
+raw 86 windows
+baseline-subtracted 86 windows
+                source         era   t_peak  f_peak  bright                                         win_note  tau_decay_10_90  shape_ratio_decay
+0       MAXI J1305-704       other  56032.5    0.06   False                                             auto            36.28               0.18
+1   Swift J1910.2-0546       other  56088.5    0.75    True                      auto; split before re-flare            24.02               0.80
+2   Swift J1910.2-0546       other  56198.5    0.06   False                                   auto; re-flare             9.83               3.26
+3          4U 1755-338       study  59611.5    0.07   False                                             auto            13.56               1.23
+4          4U 1755-338       study  60047.5    0.10   False                      auto; split before re-flare            28.59               0.58
+5          4U 1755-338       study  60414.5    0.10   False                                   auto; re-flare            36.62               1.84
+6          4U 1755-338       study  60557.5    0.07   False                                             auto            61.34               0.18
+7          4U 1755-338       study  60849.5    0.06   False                                             auto            39.14               1.40
+8          4U 1755-338       study  61281.5    0.36    True                      auto; split before re-flare             1.89                NaN
+9          4U 1755-338       study  61299.5    0.16    True                                   auto; re-flare              NaN                NaN
+10             Aql X-1  validation  55162.5    0.31    True                      auto; split before re-flare             3.74               2.23
+11             Aql X-1  validation  55200.5    0.08   False                                   auto; re-flare              NaN                NaN
+12             Aql X-1  validation  55203.5    0.08   False            auto; re-flare; split before re-flare            15.65               0.62
+13             Aql X-1  validation  55252.5    0.06   False                         auto; re-flare; re-flare            10.09               7.77
+14             Aql X-1  validation  55453.5    0.37    True                                             auto            12.27               3.35
+15             Aql X-1  validation  55874.5    0.76    True                                             auto            11.00               3.33
+16             Aql X-1       other  56463.5    0.88    True                                             auto            18.98               3.42
+17             Aql X-1       other  56853.5    0.37    True                                             auto             5.58               3.42
+18             Aql X-1       other  57085.5    0.08   False                                             auto             1.97               0.69
+19             Aql X-1       study  57608.5    0.99    True                                             auto            17.80               3.49
+20             Aql X-1       study  57942.5    0.07   False                                             auto             4.68               2.65
+21             Aql X-1       study  58174.5    0.40    True                                             auto             7.84               5.84
+22             Aql X-1       study  58441.5    0.09   False                                             auto            24.25               0.13
+23             Aql X-1       study  58719.5    0.53    True                                             auto             7.81               7.33
+24             Aql X-1       study  58946.5    0.14    True                                             auto             5.38               2.85
+25             Aql X-1       study  59101.5    0.50    True                                             auto            14.31              12.82
+26             Aql X-1       study  59548.5    0.59    True                                             auto             8.72               4.23
+27             Aql X-1       study  59746.5    0.19    True                                             auto             2.41               1.18
+28             Aql X-1       study  60161.5    0.88    True                                             auto            15.31               4.54
+29             Aql X-1       study  60586.5    0.56    True                                             auto             8.52               3.09
+30             Aql X-1       study  61085.5    1.14    True                                             auto            19.63               1.99
+31          4U 1608-52  validation  55265.5    0.48    True                                             auto             9.61               0.50
+32          4U 1608-52  validation  55649.5    0.76    True                      auto; split before re-flare            29.84               5.31
+33          4U 1608-52  validation  55780.5    0.07   False                                   auto; re-flare              NaN                NaN
+34          4U 1608-52       other  55994.5    0.09   False                                   auto; re-flare            20.13               0.25
+35          4U 1608-52       other  56216.5    0.46    True                                             auto             5.66               1.23
+36          4U 1608-52       other  56447.5    0.41    True                                             auto             4.69               3.91
+37          4U 1608-52       other  56696.5    0.48    True                      auto; split before re-flare            20.04              10.40
+38          4U 1608-52       other  56759.5    0.07   False                                   auto; re-flare             3.85               1.35
+39          4U 1608-52       other  56940.5    0.32    True                      auto; split before re-flare              NaN                NaN
+40          4U 1608-52       other  56941.5    0.29    True                                             auto             4.09               0.88
+41          4U 1608-52       other  57021.5    0.10   False                                   auto; re-flare            20.94               0.87
+42          4U 1608-52       study  57612.5    1.06    True                                             auto            32.20               1.76
+43          4U 1608-52       study  57919.5    0.51    True                      auto; split before re-flare              NaN                NaN
+44          4U 1608-52       study  57923.5    0.39    True                                             auto             5.96               1.55
+45          4U 1608-52       study  58046.5    0.16    True                                   auto; re-flare            17.88               0.10
+46          4U 1608-52       study  58294.5    0.40    True                                             auto             4.51               2.27
+47          4U 1608-52       study  58555.5    0.27    True                                             auto             4.65               3.22
+48          4U 1608-52       study  59000.5    0.71    True                                             auto            33.62               4.54
+49          4U 1608-52       study  59427.5    0.19    True                                             auto             2.61               1.23
+50          4U 1608-52       study  59888.5    0.64    True                                             auto            21.17               1.23
+51          4U 1608-52       study  60369.5    0.17    True                                             auto             3.10               2.54
+52          4U 1608-52       study  60663.5    0.26    True                                             auto             9.38               0.80
+53          4U 1608-52       study  60739.5    0.66    True                                             auto            14.12               1.77
+54          4U 1608-52       study  61041.5    0.22    True                                             auto            32.81               0.16
+55            Terzan 5  validation  55487.5    0.44    True                                             auto              NaN                NaN
+56            Terzan 5  validation  55861.5    0.06   False                                             auto             1.36                NaN
+57            Terzan 5       other  56130.5    0.26    True                      auto; split before re-flare              NaN                NaN
+58            Terzan 5       other  56133.5    0.27    True                                             auto            11.61               0.77
+59            Terzan 5       other  56231.5    0.12   False            auto; re-flare; split before re-flare            31.47                NaN
+60            Terzan 5       other  56319.5    0.05   False                         auto; re-flare; re-flare             0.52               5.23
+61            Terzan 5       other  57133.5    0.38    True                                             auto            20.26               0.67
+62            Terzan 5       study  58942.5    0.03   False                                             auto             3.96               0.53
+63            Terzan 5       study  59523.5    0.03   False                                             auto              NaN                NaN
+64            Terzan 5       study  60007.5    0.24    True                                             auto             7.16               2.56
+65            Terzan 5       study  60612.5    0.05   False                                             auto             5.83              13.26
+66            Terzan 5       study  60758.5    0.07   False                      auto; split before re-flare            12.90               0.92
+67            Terzan 5       study  60832.5    0.07   False            auto; re-flare; split before re-flare             4.62               8.05
+68            Terzan 5       study  60903.5    0.07   False  auto; re-flare; re-flare; split before re-flare             4.59               6.84
+69            Terzan 5       study  60976.5    0.08   False               auto; re-flare; re-flare; re-flare            11.99               0.82
+70            Terzan 5       study  61162.5    0.09   False                                             auto             1.31                NaN
+71            Terzan 5       study  61194.5    0.06   False                                             auto             4.75               1.89
+72            Terzan 5       study  61267.5    0.06   False                                             auto            14.90               1.15
+73            Terzan 5       study  61349.5    0.06   False                                             auto             1.48               2.55
+74      MAXI J1816-195       study  59740.5    0.14    True                                             auto             8.86               1.65
+75    SAX J1808.4-3658  validation  55871.5    0.12    True                                             auto             4.21               0.93
+76      MAXI J0556-332  validation  55602.5    0.11   False                      auto; split before re-flare            31.97               0.19
+77      MAXI J0556-332  validation  55738.5    0.05   False                                   auto; re-flare            30.02               0.06
+78         1A 1744-361       study  60520.5    0.06   False                                             auto             7.23               2.38
+79            NGC 6440  validation  55202.5    0.18    True                                             auto            18.88               4.16
+80            NGC 6440       other  57097.5    0.19    True                                             auto            11.88               4.13
+81            NGC 6440       study  61285.5    0.20    True                                             auto            29.92              11.29
+82   HETE J1900.1-2455  validation  55152.5    0.06   False                                             auto             4.95               6.14
+83   HETE J1900.1-2455       other  56092.5    0.05   False                                             auto             1.36               1.19
+84   HETE J1900.1-2455       other  56427.5    0.06   False                                             auto             0.69                NaN
+85   HETE J1900.1-2455       other  57253.5    0.05   False                                             auto             4.29               3.21
+finished

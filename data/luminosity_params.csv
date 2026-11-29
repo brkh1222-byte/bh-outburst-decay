@@ -1,0 +1,19 @@
+source,dist_kpc,dist_err_kpc,dist_ref,mass_msun,mass_err_msun,mass_ref,h3_use,note
+A0620-00,1.06,0.1,"BlackCAT online 2026-11-29 (key Cantrell2010)",6.6,0.3,"BlackCAT (key Cantrell2010)",yes,
+GS 2000+25,2.7,0.7,"BlackCAT (key Jonker2004)",7.15,1.65,"BlackCAT range 5.5-8.8 (key Ioannou2004); centre and half-width used",yes,
+GS 1124-68,4.95,0.67,"BlackCAT (4.95 +0.69 -0.65)",11.0,2.0,"BlackCAT (11.0; error not listed, 2.0 assumed)",yes,mass error assumed
+V404 Cyg,2.39,0.14,"BlackCAT (radio parallax)",9.0,0.6,"BlackCAT (9; error not listed, 0.6 assumed)",yes,mass error assumed
+A1524-62,8.0,0.9,"BlackCAT (key YanesRizo2023)",5.8,2.7,"BlackCAT (5.8; error not listed, 2.7 assumed)",yes,mass error assumed
+XTE J1550-564,4.5,0.5,"BlackCAT (key Orosz2011a)",11.7,3.9,"BlackCAT range 7.8-15.6 (key Orosz2011a); centre and half-width used",yes,
+GRO J1655-40,3.2,0.2,"BlackCAT (key Hjellming1995)",6.0,0.4,"BlackCAT (key Shahbaz2003a)",yes,
+Swift J1753.5-0127,3.9,0.7,"data/sample.csv (Yanes-Rizo et al. 2025)",8.8,1.3,"data/sample.csv (Yanes-Rizo et al. 2025)",yes,mass from line-width relation
+GRS 1716-249,6.9,1.1,"data/sample.csv (Casares et al. 2023); BlackCAT still lists 2.4",6.4,2.6,"data/sample.csv (Casares et al. 2023; +3.2 -2.0)",yes,mass from line-width relation
+MAXI J1820+070,2.96,0.33,"data/sample.csv (Atri et al. 2020)",8.48,0.76,"data/sample.csv (Torres et al. 2020)",yes,
+4U 1543-47,7.5,0.5,"data/sample.csv; BlackCAT (key Jonker2004)",9.4,1.0,"data/sample.csv; BlackCAT range 8.4-10.4",yes,
+GX 339-4,8.0,3.0,"lower limit > 5 kpc (BlackCAT key Hynes2004); 8 +- 3 assumed for the sensitivity run only",5.9,3.6,"BlackCAT range 2.3-9.5 (Heida et al. 2017)",sensitivity,distance is a lower limit
+XTE J1650-500,2.6,0.7,"BlackCAT (key Homan2006)",,,"upper limit <= 7.3 only",no,mass unknown
+XTE J1859+226,12.5,1.5,"BlackCAT",,,"lower limit > 5.42 only",no,mass unknown
+MAXI J1659-152,8.6,3.7,"BlackCAT (key Kuulkers2013)",,,"none",no,mass unknown
+Swift J1727.8-1613,3.4,0.3,"data/sample.csv (Mata Sanchez et al. 2025)",,,"lower limit > 3.1 only",no,mass unknown
+GS 1354-64,,,"about 25 kpc, very uncertain",,,"lower limit only",no,distance unknown
+MAXI J1803-298,,,"none",,,"3-10 from line width",no,distance unknown

@@ -1,0 +1,30 @@
+{
+ "sigma_int": 0.24,
+ "n_sim": 300,
+ "note": "uses orbital periods and measurement errors only; the original-13 comparison was not rerun (plan v1 power: 0.84 for B = 0.5, 0.39 for B = 0.3; computed later: 0.48 for 1/3, 0.99 for 2/3)",
+ "extended primary": {
+  "N_systems": 18,
+  "N_outbursts": 32,
+  "porb_min_d": 0.10041666666666665,
+  "porb_max_d": 6.471167916666667,
+  "N_below_1d": 12,
+  "N_above_1d": 6,
+  "single_power_law_B_0.20": 0.2833333333333333,
+  "single_power_law_B_0.30": 0.5433333333333333,
+  "single_power_law_B_0.50": 0.9133333333333333,
+  "single_power_law_B_0.67": 1.0,
+  "saturating_truth_B_0.33_fixed_break_fit": 0.36,
+  "saturating_truth_B_0.67_fixed_break_fit": 0.87,
+  "saturating_truth_B_0.83_fixed_break_fit": 0.96,
+  "saturating_truth_B_0.67_single_power_law_fit": 0.82,
+  "false_positive_rate_B_0": 0.03333333333333333
+ },
+ "neutron stars": {
+  "N_systems": 7,
+  "N_outbursts": 71,
+  "porb_min_d": 0.06749999999999999,
+  "porb_max_d": 11.834166666666668,
+  "single_power_law_B_0.50": 0.7,
+  "single_power_law_B_0.67": 0.9033333333333333
+ }
+}

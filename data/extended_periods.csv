@@ -1,0 +1,20 @@
+source,class,porb_h,porb_err_h,porb_method,porb_quality,porb_ref,note
+A0620-00,BH,7.752340,0.000002,radial velocities,A,"BlackCAT (Corral-Santana et al. 2016, online table read 2026-11-29); original: McClintock & Remillard 1986; Gonzalez Hernandez et al. 2014 (MNRAS 438, L21)",original abstract not opened
+GS 2000+25,BH,8.258095,0.000005,radial velocities,A,"BlackCAT (online table read 2026-11-29); original as cited there",original not opened
+GS 1124-68,BH,10.38252,0.00002,radial velocities,A,"BlackCAT (online table read 2026-11-29); original as cited there",original not opened
+V404 Cyg,BH,155.30803,0.00005,radial velocities,A,"Casares et al. 2019, MNRAS 488, 1356 (6.471170(2) d; table read 2026-11-25); BlackCAT gives the same",verified
+A1524-62,BH,6.24,0.24,photometry (ellipsoidal),B,"Yanes-Rizo et al., arXiv:2311.08480 (abstract: likely orbital period of 0.26 +- 0.01 d); BlackCAT 6.2 +- 0.2 h",abstract read 2026-11-29; authors call it likely
+H 1705-250,BH,12.51,0.03,radial velocities,A,"BlackCAT (online table read 2026-11-29); original as cited there",original not opened; no usable decay time
+GRO J0422+32,BH,5.091850,0.000005,radial velocities,A,"BlackCAT (online table read 2026-11-29); original as cited there",hard-band outburst only
+GRS 1009-45,BH,6.8449,0.0003,radial velocities,A,"BlackCAT (online table read 2026-11-29); original as cited there",hard-band outburst only
+4U 1755-338,BH,4.4,,X-ray dips,B,"BlackCAT (~4.4 h; online table read 2026-11-29); original as cited there",candidate; approximate value
+Swift J1910.2-0546,BH,,,lower limit only (>6.2 h),C,"BlackCAT (online table read 2026-11-29)",no usable period
+MAXI J1305-704,BH,9.5,0.1,radial velocities,A,"BlackCAT (online table read 2026-11-29); original as cited there",no bright outburst
+Aql X-1,NS,18.95,,photometry/spectroscopy,A,"Yan & Yu 2015 Table 1 (their refs: Rutledge et al.; Welsh et al.)",compilation value
+4U 1608-52,NS,12.89,,photometry,B,"Yan & Yu 2015 Table 1 (their ref: Guver et al.; period from Wachter et al. 2002 not opened)",compilation value
+GRO J1744-28,NS,284.02,,pulsar timing,A,"Yan & Yu 2015 Table 1 (their refs: Nishiuchi et al.; Finger et al.)",compilation value
+1A 1744-361,NS,1.62,,X-ray dips,B,"Yan & Yu 2015 Table 1 (their ref: Bhattacharyya et al.)",compilation value
+2S 1803-245,NS,9,,other,C,"Yan & Yu 2015 Table 1 (their ref: Cornelisse et al.)",compilation value given without decimals; treated as uncertain
+Cen X-4,NS,15.1,,radial velocities,A,"Baglio et al. 2014, A&A (arXiv:1404.4051 abstract: 15.1 hours orbital period); refined value in Casares et al. 2007 (arXiv:0705.3350) not opened",abstract read 2026-11-29
+MAXI J1816-195,NS,4.8,,pulsar timing,A,"Bult et al. 2022, ApJL (arXiv:2208.04721 abstract: orbital period of 4.8 hours)",abstract read 2026-11-29
+SAX J1808.4-3658,NS,2.01,,pulsar timing,A,"Hartman et al. 2009, ApJ 702, 1673 (arXiv:0902.2112 abstract: 2 hr binary orbital period); 2.01 h is the standard value, exact figure not re-read",abstract read 2026-11-29
