@@ -38,9 +38,11 @@ def main():
         ax.errorbar(g.porb_d, 10 ** g.logtau, yerr=[10 ** g.logtau - 10 ** (g.logtau - g.sig), 10 ** (g.logtau + g.sig) - 10 ** g.logtau],
                     fmt="o", ms=5, color="k", mfc=mfc, capsize=2, lw=0.8, label=lab, zorder=5)
         if new:
-            off = {"A1524-62": (-44, 5), "A0620-00": (-40, -3), "GS 2000+25": (5, -9), "GS 1124-68": (5, 3), "V404 Cyg": (-36, 7)}
+            # labels sit clear of all symbols, joined to their points by thin lines
+            off = {"A1524-62": (-46, 14), "A0620-00": (-62, -58), "GS 2000+25": (14, -46), "GS 1124-68": (16, 16), "V404 Cyg": (-46, -28)}
             for _, r in g.iterrows():
-                ax.annotate(r.source, (r.porb_d, 10 ** r.logtau), fontsize=6, xytext=off.get(r.source, (4, 4)), textcoords="offset points")
+                ax.annotate(r.source, (r.porb_d, 10 ** r.logtau), fontsize=6, xytext=off.get(r.source, (4, 4)), textcoords="offset points",
+                            arrowprops=dict(arrowstyle="-", lw=0.4, color="0.4", shrinkA=0, shrinkB=3))
     ax.set_xscale("log"); ax.set_yscale("log")
     ax.set_xlabel(r"$P_{\rm orb}$ (d)"); ax.set_ylabel(r"$\tau_{\rm d,10-90}$ (d)")
     ax.set_title("(a) black holes, extended sample", fontsize=9)

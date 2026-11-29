@@ -67,8 +67,8 @@ def fig_lightcurves():
     h, l = axes[0, 0].get_legend_handles_labels()
     h += [Line2D([], [], marker="o", ls="", color="w", mec="k", label="decay point"),
           Line2D([], [], marker="^", ls="", color="w", mec="k", label="rise point")]
-    axes[0, 0].legend(handles=h, loc="lower left", fontsize=6.5, ncol=2)
-    fig.tight_layout()
+    fig.legend(handles=h, loc="lower center", fontsize=6.5, ncol=5, frameon=False)   # below the panels: covers no data
+    fig.tight_layout(rect=(0, 0.04, 1, 1))
     fig.savefig(OUT / "fig1_lightcurves.pdf")
     plt.close(fig)
 
