@@ -44,7 +44,7 @@ Item numbers are those of `editorial_decision.md`. New numbers come from `src/re
 | 34 | Done | Native sampling facts given; the 0.10 dex is called a chosen value. |
 | 35 | Done | MAXI README and Krimm et al. 2013 cited for the Crab factors; the 3.45 sum is called ours. |
 | 36 | Done | MAXI J1659−152 with the RXTE value: 0.12 (−0.13 to 0.39). |
-| 37 | Done | Appendix A lists every manual decision. |
+| 37 | Withdrawn | An appendix table of every manual decision was added and then removed at the author's request (2026-11-29). The decisions are in the two override files of the data release; a ready table is in `source_checks.md`, item 37. |
 | 38 | Done | On-demand defaults attributed to the request form; automatic bright-source exclusion mentioned; authors not contacted (stated). |
 | 39, 41–43 | Done | See first pass. |
 | 40 | Done | Injections with linear and exponential-to-linear decays: no bias (≤ 0.003 dex). |

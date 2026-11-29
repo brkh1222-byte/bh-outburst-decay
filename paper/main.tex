@@ -118,7 +118,7 @@ Before a decay can be timed, we must decide where each outburst starts and ends.
 
 We find outbursts automatically in each MAXI light curve. A seven-point (seven-day) running median must exceed 0.05\,Crab to start a candidate, and candidates closer than 30\,d are merged. Each window is extended in both directions until the smoothed flux falls below the larger of 10 per cent of the peak and 0.01\,Crab, and is then padded by 15\,d. Where padded windows overlap, they are split at the midpoint. Because of the seven-day median, the 0.05\,Crab threshold and the 30\,d merging, this detector cannot find outbursts that last only a few days, and it joins outbursts that follow each other closely. A window is also split when the flux falls below 25 per cent of the peak and then rises again above twice that minimum and above 0.05\,Crab; the later part is labelled a re-flare. Near the Galactic Centre the MAXI flux does not always return to zero between outbursts. We therefore subtract from each window a local baseline, the median flux within 60\,d on either side outside all outburst windows.
 
-Two short override files, kept with the code, record every manual decision with its reason; Table~\ref{tab:manual} lists all of them. These cover the restriction of Swift~J1727.8$-$1613 to its 2023--24 outburst (its other windows are noise, and BAT confirms only this outburst), the removal of two short spikes, the removal of Swift~J1753.5$-$0127 (its MAXI light curve contains only the end of its 2005--2017 outburst), and the flags for source confusion described in Section~\ref{sec:confusion}, two of which were added after the analysis. The study window runs from 2016 January 1 (MJD 57388) to 2026 November. MAXI windows with earlier peaks (from 2009 August) are also measured; they are used in the validation and, under the plan's rule for choosing measurements (Section~\ref{sec:stats}), in the test.
+Two short override files, kept with the code and part of the data release, record every manual decision with its reason. These cover the restriction of Swift~J1727.8$-$1613 to its 2023--24 outburst (its other windows are noise, and BAT confirms only this outburst), the removal of two short spikes, the removal of Swift~J1753.5$-$0127 (its MAXI light curve contains only the end of its 2005--2017 outburst), and the flags for source confusion described in Section~\ref{sec:confusion}, two of which were added after the analysis. The study window runs from 2016 January 1 (MJD 57388) to 2026 November. MAXI windows with earlier peaks (from 2009 August) are also measured; they are used in the validation and, under the plan's rule for choosing measurements (Section~\ref{sec:stats}), in the test.
 
 \subsection{Sources and orbital periods}
 \label{sec:sample}
@@ -701,36 +701,6 @@ The MAXI and Swift/BAT light curves are public at \url{http://maxi.riken.jp} and
 \bibliographystyle{mnras}
 \bibliography{references}
 
-
-\appendix
-\section{Manual decisions on outburst windows}
-\label{app:manual}
-
-Table~\ref{tab:manual} lists every decision in the two override files of the data release. A removed window is absent from the catalogue; a flagged window is listed there but used in no statistic and no test.
-
-\begin{table*}
-\centering
-\caption{All manual decisions. `When' gives the time of the decision relative to the tests: A, 2026 November 22, before the first test (by the header of the file; no independent time stamp exists); B, the same day, after the first result; C, 2026 November 29, before the extended test; D, 2026 November 29, after all results.}
-\label{tab:manual}
-\begin{tabular}{llp{3.6cm}p{7.4cm}l}
-\toprule
-Source & Peak MJD & Decision & Reason & When \\
-\midrule
-Swift J1727.8$-$1613 & outside 60100--60500 & windows removed & Noise in a noisy MAXI light curve; BAT confirms only the 2023--24 outburst. & A \\
-Swift J1753.5$-$0127 & all & source removed from the MAXI measurement & Only the end of the 2005--2017 outburst is in the MAXI data. & A \\
-MAXI J1727$-$203 & 60186 & window removed & Short spike, not an outburst. & A \\
-MAXI J1810$-$222 & 61307 & window removed & Short flare ($\tau<1$\,d), probably an artefact or another source. & A \\
-MAXI J1631$-$479 & all & flagged & Not separated from 4U~1630$-$47, 0.6\degr\ away, in the MAXI data. & A \\
-4U 1630$-$47 & 58490.5 & flagged & MAXI~J1631$-$479 was in outburst at the same time. & A \\
-4U 1630$-$47 & 58687.5 & flagged & Probably MAXI~J1631$-$479 again (Swift; ratio of the two MAXI light curves). & D \\
-GS 1354$-$64 & 58537.5 & flagged & MAXI~J1348$-$630, 1.8\degr\ away, peaked at MJD 58523.5; BAT shows no outburst of GS~1354$-$64. & A \\
-GS 1354$-$64 & 58560.5 & flagged & Tail of the same event, split off by the detector as a re-flare. & B \\
-4U 1755$-$338 & 61281 & flagged & Suspected artefact: a 12\,d ramp that ends in a data gap, repeated twice. & C \\
-H1743$-$322 & 60016.5 & flagged & SLX~1746$-$331, 1.2\degr\ away, was the active source; BAT shows at most 0.012\,Crab at H1743$-$322. & D \\
-H1743$-$322 & 61279.5 & flagged & Probable confusion with MAXI~J1750$-$327, 0.9\degr\ away; BAT has no data at the peak. & D \\
-\bottomrule
-\end{tabular}
-\end{table*}
 
 \bsp
 \label{lastpage}
