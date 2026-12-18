@@ -1,0 +1,22 @@
+{
+  "title": "Code, analysis plans and results for “Do larger discs decay more slowly? Decay timescales of black hole X-ray transient outbursts and a statistical test against orbital period”",
+  "upload_type": "software",
+  "description": "<p>Research compendium for the preprint <em>Do larger discs decay more slowly? Decay timescales of black hole X-ray transient outbursts and a statistical test against orbital period</em> and its short version.</p><p>It contains the measurement tables, the system-parameter table with references, the transcribed literature timescales, the analysis plan with its SHA-256 fingerprints and dated amendments, all code, the figures and the manuscripts (PDF and LaTeX source). The MAXI and Swift/BAT light curves are public from their archives.</p><p>Licence: code under MIT (see LICENSE).</p><p>An AI assistant (Claude, Anthropic) wrote the analysis code under the author's direction; see the paper's AI-use statement.</p>",
+  "creators": [
+    {
+      "name": "Jadamba, Berkh",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "black holes",
+    "X-ray transients",
+    "accretion discs",
+    "disc instability model",
+    "outburst decay",
+    "orbital period",
+    "MAXI"
+  ]
+}
