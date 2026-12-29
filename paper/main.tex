@@ -1,5 +1,4 @@
 % Draft manuscript for MNRAS (revision 4, 2026-11-29: answers to the simulated review in notes/review_2026-11-29/).
-% The author block and the "Use of AI tools" paragraph were written by the author; do not change them without asking.
 % Compile with mnras.cls (e.g. Overleaf "MNRAS template"):
 %   pdflatex main && bibtex main && pdflatex main && pdflatex main
 % Every number comes from results/ : h1_results.json, h1_robustness.csv, h1_hierarchical.txt,
@@ -25,11 +24,11 @@
 \newcommand{\firstauthor}{Berkh Jadamba}
 \newcommand{\firstaffil}{Independent researcher}
 \newcommand{\firstemail}{berkh@hologemma.com}
-\author[B. Jadamba]{\firstauthor$^{1}$\thanks{E-mail: \firstemail}
+\author[B. Jadamba]{\firstauthor$^{1}$\thanks{E-mail: \firstemail; ORCID: 0009-0000-3950-2065}
 \\
 $^{1}$\firstaffil}
 
-\date{Accepted XXX. Received YYY; in original form ZZZ}
+\date{}
 \pubyear{2026}
 
 \begin{document}
@@ -38,7 +37,7 @@ $^{1}$\firstaffil}
 \maketitle
 
 \begin{abstract}
-Some black holes orbit a companion star. Gas from the star flows into a flat, rotating accretion disc around the black hole. Such systems, called black hole X-ray transients, stay faint for years to decades. Then they brighten in X-rays for weeks to months, in an outburst, and fade again. The disc instability model, with the disc kept hot by X-rays from its centre, says that an outburst fades on a time set by the size of the disc. Systems with a longer orbital period have room for a larger disc. They should therefore fade more slowly, at least up to periods of about a day. We test this prediction. We measure the e-folding decay time, in which the X-ray flux falls by a factor of about 2.7, from two points on each fading light curve. We do this for 21 outbursts of 12 sources seen by the all-sky X-ray monitor MAXI in 2016--2026, and add earlier measurements of systems with known periods. We then fit a straight line to the logarithm of the decay time against the logarithm of the period. Its slope $B$ is zero if there is no dependence. A first test on 13 systems gives $B=0.17$ (95 per cent interval $-0.17$ to $0.52$). An extended test on 18 systems with periods of 0.10 to 6.5\,d, whose plan was public before the test, gives $B=0.13$ ($-0.12$ to $0.37$). No increase is detected. If the relation is a single power law, slopes of $2/3$ or more, our estimate for simple disc models, have a probability of about $10^{-4}$. A slope of $1/3$ is not excluded. If one suspect event that we set aside is real, the upper limit is $0.62$. King \& Ritter (1998) predict that the decay time levels off at about 40\,d above a period of about a day. With a break fixed at 1\,d, the slope below it is $0.22$ ($-0.14$ to $0.57$) and the level above it is 39\,d (26--56\,d), compatible with 40\,d. But no break is detected, and a break at 0.5\,d leaves the slope unconstrained. That the two-point time measures the time the disc takes to drain (the viscous time) is an assumption. Seven systems with a neutron star in place of a black hole give $B=0.35$ ($0.17$ to $0.52$), a result that depends on one system. A published 2019 outburst of GS~1354$-$64 is probably light from the nearby MAXI~J1348$-$630.
+Do black holes in wider orbits take longer to fade after an X-ray outburst? A wider orbit leaves room for a larger disc of gas. If the fading time measures how long that disc takes to drain, we might expect a longer outburst. We measured how long the brightness took to fall by a factor of about 2.7 in 21 MAXI outbursts from 12 sources (2016--2026) and added earlier measurements. We describe the link between fading time and orbital period with a power $B$, where zero means no trend. In 13 systems we found $B=0.17$ (95 per cent interval $-0.17$ to $0.52$). In an extended test planned publicly in advance, 18 systems spanning 0.10 to 6.5 days gave $B=0.13$ ($-0.12$ to $0.37$). Neither test detected a clear increase. A single steep trend ($B\geq2/3$) looks unlikely, but $B=1/3$ remains possible. Including one disputed event raises the upper limit to 0.62. The data also allow fading times to level off near 40 days, as King \& Ritter (1998) predicted, but do not establish a break.
 \end{abstract}
 
 \begin{keywords}
@@ -49,16 +48,11 @@ accretion, accretion discs -- black hole physics -- X-rays: binaries -- stars: b
 \section{Introduction}
 \label{sec:intro}
 
-\subsection{Background from first principles}
-\label{sec:background}
+\subsection{Why orbital period might matter}\label{sec:background}
 
-This subsection explains, for readers outside the field, the ideas that the rest of the paper relies on. Specialists can skip to Section~\ref{sec:prediction}.
+When a black hole pulls gas from a nearby star, the gas spirals inwards through a rotating disc. Friction heats the gas until the inner disc shines in X-rays. The disc can store gas for years and then release much of it in a short outburst. We study the part that follows the peak, when the X-rays fade.
 
-\paragraph*{Black hole binaries.} When a very massive star runs out of fuel, its core can collapse into a black hole, an object whose gravity is so strong that not even light escapes from it. Many stars live in pairs that orbit each other, called \emph{binary stars}, so a black hole can end up in orbit around a companion star. If the companion is a star of low mass, often lighter than the Sun, the system is a \emph{low-mass X-ray binary}. The black hole cannot be seen directly. Its presence is inferred from the motion of the companion. If that motion shows that the unseen object is too heavy to be a neutron star, the black hole is called \emph{dynamically confirmed}. Systems without such a measurement, whose X-ray behaviour resembles that of known black holes, are \emph{black hole candidates}. A \emph{neutron star} is the other compact remnant of a collapsed core, lighter than a black hole and with a solid surface. Neutron stars form the same kind of binaries, and we use them as a comparison sample.
-
-\paragraph*{Mass transfer and the accretion disc.} Around each star of a binary is a region, its \emph{Roche lobe}, inside which gas is held by the gravity of that star rather than the other. If the companion fills its Roche lobe, gas spills over near the point between the two stars where their pulls balance (the inner Lagrangian point) and falls towards the black hole. This flow is called \emph{mass transfer}. The gas cannot fall straight in, because it carries the sideways motion of the orbit (angular momentum). Instead it settles into a flat, rotating \emph{accretion disc} around the black hole. Each ring of gas in the disc orbits at the speed set by gravity at its radius (\emph{Keplerian rotation}), so inner rings orbit faster than outer ones. Friction between neighbouring rings, called \emph{viscosity}, slowly carries angular momentum outwards. As a result most of the gas spirals inwards and is finally swallowed, or \emph{accreted}. The strength of the viscosity is usually described by a single number, $\alpha$ (the $\alpha$ prescription of \citealt{ShakuraSunyaev1973}). The disc cannot grow without limit. The tidal pull of the companion cuts it off at a fixed fraction of the Roche lobe of the black hole (Section~\ref{sec:theory}).
-
-\paragraph*{Why X-rays.} As gas spirals inwards it falls deeper into the gravity of the black hole and releases energy, which friction turns into heat. Close to the black hole the disc reaches temperatures of millions of degrees, and gas this hot shines mostly in X-rays. The X-ray luminosity, the power emitted in X-rays, therefore rises and falls roughly in proportion to the \emph{accretion rate}, the mass that reaches the black hole per unit time. There is an upper limit, the \emph{Eddington luminosity}, at which the push of the radiation on the infalling gas balances gravity. It is proportional to the mass of the accreting object. X-ray photons are described by their energy in kilo-electronvolts (keV). Photons of a few keV are called \emph{soft} X-rays and those of tens of keV \emph{hard} X-rays. An X-ray binary can switch between a \emph{soft state}, in which the hot inner disc dominates, and a \emph{hard state}, in which most of the X-rays have high energies.
+A wider orbit leaves more room for gas to spread out. If it takes longer to drain a larger disc, we should see a slower decline in systems with longer orbits. The rate also depends on how efficiently the gas transfers angular momentum through the disc (\citealt{ShakuraSunyaev1973}, Section~\ref{sec:theory}).
 
 \paragraph*{Outbursts and quiescence.} Most known black hole low-mass X-ray binaries are \emph{transients}. They spend years to decades in a faint state called \emph{quiescence}, and then brighten by several orders of magnitude for weeks to months in an \emph{outburst} \citep{Tetarenko2016}. A plot of brightness against time is a \emph{light curve}. In an outburst it rises to a peak and then decays back towards quiescence, sometimes with secondary flares, or \emph{re-flares}, on the way. An outburst that never reaches the soft state is called a \emph{failed} outburst.
 
@@ -197,6 +191,10 @@ We transcribed the black hole entries of \citet[][their tables 1 and 8; 42 outbu
 
 %=====================================================================
 \section{Methods}
+
+\subsection*{Why I chose this method}
+I chose orbital period because it gives me a way to estimate how much room the disc has without using the X-ray decline itself. I then needed a measure of fading that I could apply even when an outburst changed shape. Measuring the decline between two points lets me compare events without assuming that the whole curve follows one exponential. The tradeoff is that I measure how fast the light fades. Whether that also tells me how fast the disc drains remains an assumption.
+
 \label{sec:method}
 
 This section explains how a decay time is measured, how its uncertainty is estimated, how the method was checked, and how the test of the period dependence works. The checks come first on purpose: we wanted to know that the measurement can be trusted before looking at the result.
@@ -722,7 +720,7 @@ These conclusions rest on 18 systems, 13 of them analysed twice, and on plans of
 
 This research used MAXI data provided by RIKEN, JAXA and the MAXI team, Swift/BAT transient monitor results provided by the Swift/BAT team, INTEGRAL data products obtained through the Multi-Messenger Online Data Analysis service of the University of Geneva, and data from the High Energy Astrophysics Science Archive Research Center (HEASARC), including Ariel~V, Ginga and Vela~5B light curves. It made use of the BlackCAT catalogue and of NASA's Astrophysics Data System. The analysis used \textsc{numpy} \citep{Harris2020}, \textsc{scipy} \citep{Virtanen2020}, \textsc{pandas} \citep{McKinney2010}, \textsc{astropy} \citep{Astropy2022}, \textsc{emcee} \citep{ForemanMackey2013}, \textsc{lmfit} \citep{Newville2014} and \textsc{matplotlib} \citep{Hunter2007}.
 
-\textit{Use of AI tools.} An AI assistant (Claude, Anthropic) was used, under the direction of the author. It wrote and debugged the analysis scripts. The choice of sample and the decisions on what to report were developed by the author with AI assistance. The analysis plans, the record of their deviations and all code are public, so that every step can be checked. The author has reviewed the code, the results and the text and takes full responsibility for the content of this paper. 
+\textit{Author contributions and AI disclosure.} Berkh Jadamba selected the research question and methodology, directed the computational investigation, interpreted the findings, prepared the initial rough draft, and reviewed the manuscript. Claude (Anthropic) implemented and debugged the analysis scripts and assisted with sample selection and reporting decisions. Claude prepared a full manuscript draft. Claude and ChatGPT (OpenAI) assisted with revising and preparing the manuscript. ChatGPT wrote the explanation of the method choice. The author takes full responsibility for the research and its conclusions.
 
 \textit{Funding.} This work received no specific funding.
 
